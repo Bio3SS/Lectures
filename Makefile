@@ -30,15 +30,14 @@ current: target
 ######################################################################
 
 vim_session:
-	bash -ic "vmt notes.md lectures.txt"
+	bash -ic "vmt notes.md lectures.txt index.md"
 
 ## README is for people who might want to actually fork this; may not be up to date
-Sources += Makefile README.md notes.md hours.md
+Sources = Makefile
+Sources += $(wildcard *.md)
 
 ## Keeping track of schedule
 Sources += lectures.txt
-
-Sources += claude.md
 
 ## Markdown pipeline experiment (see mdtalk/mdtalk.mk)
 ## linear.draft.md.pdf: linear.txt
@@ -57,12 +56,10 @@ swamp.jpg: resources/swamp_orig.jpg Makefile
 
 ## Random subject resources
 mirrors += drop
-Sources += drop.md
-## drop.filemerge: drop.md
 
 ## Admin style stuff
 ## Evals are here, and classroom info should be here
-## Pictures are mostly in ../web/ (see Makefile)
+## Pictures are mostly in ../web/
 mirrors += resources
 
 ######################################################################
@@ -214,10 +211,6 @@ Ignore += beamer.tmp
 Ignore += Heliconius_mimicry.cropped.png
 Heliconius_mimicry.cropped.png: webpix/Heliconius_mimicry.png Makefile
 	convert -crop 2100x1035+0+1072 $< $@
-
-######################################################################
-
-Sources += germ.md
 
 ######################################################################
 
