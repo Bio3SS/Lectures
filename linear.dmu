@@ -146,7 +146,7 @@ SS Examples
 
 ----------------------------------------------------------------------
 
-REPSLIDE Gypsy moths
+REPSLIDE Spongy moths
 
 BC
 
@@ -166,7 +166,7 @@ EC
 
 ----------------------------------------------------------------------
 
-REPSLIDE Gypsy moth populations
+REPSLIDE Spongy moth populations
 
 DOUBLEPDF ts/gm10165.simple.Rout
 
@@ -399,7 +399,7 @@ Assumptions
 
 		Individuals are dying at per-capita rate $d$
 
-	How we describe the population dynamics?
+	How do we describe the population dynamics?
 
 		ANS $\ds \frac{dN}{dt} = (b-d)N$
 
@@ -545,7 +545,7 @@ Scaling
 
 		If I multiply all the quantities with units of time in my model by 10, I should get an answer that looks the same, but with a different time scale
 
-		If a multiply all the quantities with units of dandelions in my model by 10, I should get an answer that looks the same, but with a different number of dandelions
+		If I multiply all the quantities with units of dandelions in my model by 10, I should get an answer that looks the same, but with a different number of dandelions
 
 ----------------------------------------------------------------------
 
@@ -631,7 +631,7 @@ Unitless quantities
 
 REPSLIDE Moth calculation
 
-	Researchers studying a gypsy moth population make the following estimates:
+	Researchers studying a spongy moth population make the following estimates:
 
 		The average reproductive female lays 600 eggs
 
@@ -793,6 +793,8 @@ Lifespan
 
 			ANS Roughly makes sense, and is also right (trust me)
 
+			ANS Like waiting for a die to come up 6: probability 1/6 per roll, so 6 rolls on average
+
 			ANS \ldots\ or ask me
 
 		ANS Average lifetime is $1/\mu * \Delta t$
@@ -807,7 +809,7 @@ Calculating \R
 
 	Both $f$ and $1/(1-p)$ are unitless (but associated with the time step)!
 
-		ANS Offspring per time steps
+		ANS Offspring per time step
 
 		ANS Life span in time steps
 
@@ -867,7 +869,7 @@ Calculating birth rate
 
 	The birth rate $b$ in the continuous-time model is new individuals per individual per unit time
 
-		An instaneous rate
+		An instantaneous rate
 
 		Units of [1/time] -- implies what assumption?
 
@@ -883,7 +885,7 @@ Calculating death rate
 
 	The death rate $d$ in the continuous-time model is deaths per individual per unit time
 
-		An instaneous rate
+		An instantaneous rate
 
 		Units of [1/time]
 
@@ -893,7 +895,7 @@ Calculating death rate
 
 ----------------------------------------------------------------------
 
-Instaneous rate of increase
+Instantaneous rate of increase
 
 	Population increases when $r=b-d > 0$
 
@@ -1037,7 +1039,7 @@ EC
 
 Example: Human population growth
 
-	In the last 50,000 years, the population of **modern humans** has increased from about 1000 to about 7 billion
+	In the last 50,000 years, the population of **modern humans** has increased from about 1000 to about 8 billion
 
 	What value of $r$ does this correspond to?  If we use a time step of 20-year generations, what value of $\lambda$ does it correspond to?
 
@@ -1045,7 +1047,7 @@ Example: Human population growth
 
 			ANS $r = \log_e(N/N(0))/t$
 
-			ANS $r = \log_e(7000000000/1000)/50000\uname{yr}$ $= 0.0003/\uname{yr}$
+			ANS $r = \log_e(8000000000/1000)/50000\uname{yr}$ $= 0.0003/\uname{yr}$
 
 		ANS $N_T = N_0 \lambda^T$
 
@@ -1053,7 +1055,7 @@ Example: Human population growth
 
 			ANS $\lambda = (N_T/N_0)^{1/T}$
 
-			ANS $\lambda = (7000000000/1000)^{1/2500}$ $= 1.006$
+			ANS $\lambda = (8000000000/1000)^{1/2500}$ $= 1.006$
 
 ----------------------------------------------------------------------
 
