@@ -15,6 +15,7 @@
 \usepackage{grffile}
 \usepackage{hyperref}
 \usepackage{url}
+\usepackage[normalem]{ulem}
 
 \input{talkdir/section.tex}
 \input{talkdir/lengths.tex}

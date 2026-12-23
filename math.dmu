@@ -4,30 +4,25 @@ INTRO Math review
 
 Notation ($e$ is cool)
 
-	In this course log or $\log_e$ means the {\em natural} logarithm (written {\em ln} in
-	the textbooks)
+	In this course log or $\log_e$ means the *natural* logarithm (written *ln* in the textbooks)
 
 		If I mean $\log_{10}$, I will say so
 
-	exp() is a synonym for ``$e$ to the power of''
+	exp() is a synonym for "$e$ to the power of"
 
 ----------------------------------------------------------------------
 
 Logarithms
 
-	Multiplying on the original scale is equivalent to adding on the log
-	scale
+	Multiplying on the original scale is equivalent to adding on the log scale
 
 		$\log(ab) = \log(a) + \log(b)$
 
-	Division is the opposite of multiplication and subtraction is the
-	opposite of addition:
+	Division is the opposite of multiplication and subtraction is the opposite of addition:
 
-		$\bigeq \log(a/b) \equiv \log\left(\frac ab\right)
-		= \log(a) - \log(b)$
+		$\bigeq \log(a/b) \equiv \log\left(\frac ab\right) = \log(a) - \log(b)$
 
-	Exponentiation is to multiplication like multiplication is to
-	addition:
+	Exponentiation is to multiplication like multiplication is to addition:
 
 		$\log(\lambda^k) = k\log(\lambda)$
 
@@ -59,15 +54,13 @@ Exponentiation
 
 Problems
 
-	You should be able to use these rules to solve simple problems,
-	algebraically, or on your calculator
+	You should be able to use these rules to solve simple problems, algebraically, or on your calculator
 
 		If $\lambda^{20} = 0.1$, what is $\lambda$?
 
 	Also, word problems
 
-		If a population declines by 90% in 20 generations, by 
-		what proportion does it decline in one generation?
+		If a population declines by 90% in 20 generations, by what proportion does it decline in one generation?
 
 ----------------------------------------------------------------------
 
@@ -105,10 +98,6 @@ Units are our friends
 
 	36 mpg = ?? L/100km
 
-		ANS
-		$\bigeq \frac{\uname{gal}}{36 \uname{mi}} $ 
-		$\bigeq  \cdot \frac{\uname{mi}}{1.6\uname{km}} $ 
-		$\bigeq \cdot \frac{3.8\uname{L}}{\uname{gal}}$ 
-		$\bigeq \cdot \frac{100\uname{km}}{100\uname{km}}$
+		ANS $\bigeq \frac{\uname{gal}}{36 \uname{mi}}$ $\bigeq  \cdot \frac{\uname{mi}}{1.6\uname{km}}$ $\bigeq \cdot \frac{3.8\uname{L}}{\uname{gal}}$ $\bigeq \cdot \frac{100\uname{km}}{100\uname{km}}$
 
 		ANS 6.6 L/100km

@@ -1,0 +1,43 @@
+\documentclass[12pt]{article}
+
+%% Pandoc version of talkdir/notes.tmp
+
+\usepackage{graphicx,grffile,xspace}
+\usepackage{xcolor}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{talkdir/slidecomm,talkdir/commands}
+\usepackage{hyperref,url}
+\usepackage[margin=1in]{geometry}
+\usepackage{wallpaper}
+
+\input{talkdir/colors.tex}
+\InputIfFileExists{./localcomm.tex}{}{}
+
+\newcommand{\pause}{}
+\newcommand{\uncover}{}
+\raggedbottom
+
+%% Slide titles (### in the .md) look like the old \noindent{\large\bf ...},
+%% and prefer page breaks between slides (old !BSL was \pagebreak[3])
+\makeatletter
+\renewcommand\subsubsection{\pagebreak[3]\@startsection{subsubsection}{3}{\z@}%
+	{1.5ex \@plus .5ex \@minus .2ex}{0.5ex}{\normalfont\large\bfseries}}
+\makeatother
+
+%% Pandoc writes loose lists, so nested lists start new paragraphs; don't add space for that
+\setlength{\partopsep}{0pt}
+
+%% For pandoc output
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+
+\begin{document}
+
+$body$
+
+\vfill
+\renewcommand{\baselinestretch}{7}
+{\tiny \sl \input{copy.tex}}
+
+\end{document}

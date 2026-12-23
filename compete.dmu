@@ -1,4 +1,3 @@
-
 UNIT 6: Competition
 
 ----------------------------------------------------------------------
@@ -13,8 +12,7 @@ Inter-species interactions
 
 		NOANS
 
-	Exploitation: interaction is good for one species but bad for the
-	other
+	Exploitation: interaction is good for one species but bad for the other
 
 		NOANS
 
@@ -22,23 +20,20 @@ Inter-species interactions
 
 		NOANS
 
-	Commensalism: interaction is good for one species, and close to
-	neutral for the other
+	Commensalism: interaction is good for one species, and close to neutral for the other
 
 		NOANS
 
-CHANGE Ask for examples. 
+CHANGE Ask for examples.
 
 ----------------------------------------------------------------------
 
 Competition
 
-	Competition occurs when two species both depend on the same
-	resource, or resources
+	Competition occurs when two species both depend on the same resource, or resources
 
-	Each species' ability to reproduce successfully is reduced by the
-	presence of the other 
-	
+	Each species' ability to reproduce successfully is reduced by the presence of the other
+
 	Via effects on any component of successful reproduction:
 
 		ANS Survival, growth, producing offspring
@@ -79,8 +74,7 @@ FIG webpix/mussels_algae.jpg
 
 ----------------------------------------------------------------------
 
-
-Competition in ecology
+ Competition in ecology
 
 	What factors determine which species survive in which habitats?
 
@@ -92,24 +86,21 @@ Competition in ecology
 
 Flour beetles
 
-	There is a series of experiments where researchers allow two
-	species of flour beetles to compete in different laboratory
-	environments 
+	There is a series of experiments where researchers allow two species of flour beetles to compete in different laboratory environments
 
-	The larger species survives better in drier conditions, and the
-	smaller species reproduces faster in moister conditions
+	The larger species survives better in drier conditions, and the smaller species reproduces faster in moister conditions
 
 	POLL  What outcomes do you expect under wet vs dry conditions?
 
 		ANS Each species wins when conditions are better for it
 
-	POLL  What if I ``tune" the conditions to something in between? What if I tune the conditions to something in between?
+	POLL  What if I "tune" the conditions to something in between? What if I tune the conditions to something in between?
 
 		ANS The species could both survive together
 
 		ANS Sometimes one survives, and sometimes the other
 
-			ANS Whichever species got a ``head start'' would survive
+			ANS Whichever species got a "head start" would survive
 
 ----------------------------------------------------------------------
 
@@ -123,16 +114,13 @@ COMMENT The confused flour beetle
 
 Outcomes of competition
 
-	In a given stable environment, we generally expect the competitive
-	interaction between two species to have one of the following results
+	In a given stable environment, we generally expect the competitive interaction between two species to have one of the following results
 
-		{\bf Dominance}: one species wins every time
+		**Dominance**: one species wins every time
 
-		{\bf Co-existence}: if both species are present, they will both
-		persist
+		**Co-existence**: if both species are present, they will both persist
 
-		{\bf Founder control}: whichever species gets established first
-		will exclude the other
+		**Founder control**: whichever species gets established first will exclude the other
 
 
 ----------------------------------------------------------------------
@@ -143,21 +131,17 @@ TSEC Population model with competition
 
 		$\ds \frac{dN}{dt} = (b(N)-d(N)) N$
 
-	We want to modify this for a species which is competing
-	with another species
+	We want to modify this for a species which is competing with another species
 
-		$\ds \frac{dN_1}{dt} = ? $
+		$\ds \frac{dN_1}{dt} = ?$
 
-	The amount of competition seen by species 1 is $\tilde N_1 = N_1 +
-	\alpha_{21} N_2$
+	The amount of competition seen by species 1 is $\tilde N_1 = N_1 + \alpha_{21} N_2$
 
 	How should our equation change?
 
-		ANS $\ds \frac{dN_1}{dt} = (b_1(\tilde N_1) - d_1(\tilde N_1))
-		N_1 $
+		ANS $\ds \frac{dN_1}{dt} = (b_1(\tilde N_1) - d_1(\tilde N_1)) N_1$
 
-		ANS $\ds \frac{dN_2}{dt} = (b_2(\tilde N_2) - d_2(\tilde N_2))
-		N_2 $
+		ANS $\ds \frac{dN_2}{dt} = (b_2(\tilde N_2) - d_2(\tilde N_2)) N_2$
 
 ----------------------------------------------------------------------
 
@@ -165,8 +149,7 @@ Carrying capacity
 
 	For this unit, we will mostly ignore Allee effects
 
-	Therefore, we expect each species to converge to its \emph{carrying
-	capacity} $K$ (or $K_1$ and $K_2$) when it is alone
+	Therefore, we expect each species to converge to its *carrying capacity* $K$ (or $K_1$ and $K_2$) when it is alone
 
 	How do we define carrying capacity in this system?
 
@@ -176,13 +159,11 @@ Carrying capacity
 
 Carrying capacity with competition
 
-	$\ds \frac{dN_1}{dt} = (b_1(\tilde N_1) - d_1(\tilde N_1))
-	N_1 $
+	$\ds \frac{dN_1}{dt} = (b_1(\tilde N_1) - d_1(\tilde N_1)) N_1$
 
 	How can this population be at equilibrium?
 
-		ANS $\tilde N_1 = K_1$:  the species has the right amount of
-		competitive pressure to make $\R=1$
+		ANS $\tilde N_1 = K_1$:  the species has the right amount of competitive pressure to make $\R=1$
 
 		ANS $N_1 = 0$: the species is not present
 
@@ -190,8 +171,7 @@ Carrying capacity with competition
 
 Logistic model
 
-	You've probably learned about the logistic model, if not you may
-	learn about it later
+	You've probably learned about the logistic model, if not you may learn about it later
 
 	This model is similar to the logistic model, except:
 
@@ -209,23 +189,20 @@ SS Balanced competition
 
 Equal competition
 
-	If the $\alpha$s are both equal to one, we have equal competition.
-	This means that the competitive effect of an individual from either
-	species is the same.
+	If the $\alpha$s are both equal to one, we have equal competition. This means that the competitive effect of an individual from either species is the same.
 
 	If $\bar N = N_1 + N_2$, then:
 
-		$\ds \frac{dN_1}{dt} = (b_1(\bar N) - d_1(\bar N)) N_1 $
+		$\ds \frac{dN_1}{dt} = (b_1(\bar N) - d_1(\bar N)) N_1$
 
-		$\ds \frac{dN_2}{dt} = (b_2(\bar N) - d_2(\bar N)) N_2 $
+		$\ds \frac{dN_2}{dt} = (b_2(\bar N) - d_2(\bar N)) N_2$
 
 	What happens in this case?
 
 		ANS Competition is mediated by only one quantity, $\bar N$.
 
-		ANS Whichever species has a higher value of $K$ can survive at a density
-		where the other one can't 
-		
+		ANS Whichever species has a higher value of $K$ can survive at a density where the other one can't
+
 		ANS Dominance!
 
 ----------------------------------------------------------------------
@@ -256,14 +233,13 @@ DOUBLEFIG competition/second.comp.Rout-2.pdf competition/second.comp.Rout-0.pdf
 
 Time plots and phase plots
 
-	\emph{Time plots} have time on one axis and show population
-	quantities on another
+	*Time plots* have time on one axis and show population quantities on another
 
 		Fixed parameters (usually)
 
 		Single starting points
 
-	\emph{Phase plots} have population quantities on both axes
+	*Phase plots* have population quantities on both axes
 
 		Fixed parameters (usually)
 
@@ -301,12 +277,11 @@ DOUBLEFIG competition/second.comp.Rout-4.pdf competition/second.comp.Rout-0.pdf
 
 Log plots and linear plots
 
-	We will look at \emph{population} quantities on either a \emph{log}
-	or \emph{linear} scale
+	We will look at *population* quantities on either a *log* or *linear* scale
 
-	Log plots show \emph{proportional} differences
+	Log plots show *proportional* differences
 
-	Linear plots show \emph{absolute} differences
+	Linear plots show *absolute* differences
 
 ----------------------------------------------------------------------
 
@@ -316,33 +291,25 @@ DOUBLEPDF competition/second.comp.Rout
 
 ----------------------------------------------------------------------
 
+ Units of $\alpha$
 
-Units of $\alpha$
+	$\tilde N_1 = N_1 + \alpha_{21} N_2$; $\tilde N_2 = N_2 + \alpha_{12} N_1$
 
-	$\tilde N_1 = N_1 + \alpha_{21} N_2$;
-	$\tilde N_2 = N_2 + \alpha_{12} N_1$
+	$\alpha_{21}$ measures the strength of the competitive effect *of* individuals of species 2 *on* the growth rate of species 1.
 
-	$\alpha_{21}$ measures the strength of the competitive effect
-	\emph{of} individuals of species 2 \emph{on} the growth rate
-	of species 1.  
-	
 	What are the units of $\alpha_{21}$?
 
 		ANS $\indiv_1/\indiv_2$
 
-	Since $\alpha$ has units, we don't expect there to be anything
-	special about $\alpha=1$
+	Since $\alpha$ has units, we don't expect there to be anything special about $\alpha=1$
 
-	Equal competition (both species have the same effect on each other)
-	is a special case of balanced competition (both species have the
-	same \emph{relative} effect on each other)
+	Equal competition (both species have the same effect on each other) is a special case of balanced competition (both species have the same *relative* effect on each other)
 
 ----------------------------------------------------------------------
 
 Balanced competition example
 
-	Two plants compete with each other for water.  The value of
-	$\alpha_{21}$ is $4 \indiv_1/\indiv_2$
+	Two plants compete with each other for water.  The value of $\alpha_{21}$ is $4 \indiv_1/\indiv_2$
 
 	POLL  Which species is bigger? 1; 2
 
@@ -350,8 +317,7 @@ Balanced competition example
 
 		ANS Species 2 individuals are bigger
 
-	If they're only competing for water, what's the value of
-	$\alpha_{12}$?
+	If they're only competing for water, what's the value of $\alpha_{12}$?
 
 		ANS $\alpha_{12} = 1\indiv_2/4\indiv_1$
 
@@ -377,47 +343,37 @@ Balanced competition
 
 		ANS Both species experience total density in the same way
 
-		ANS So the species with the higher carrying capacity (compared
-		using the same units) will dominate
+		ANS So the species with the higher carrying capacity (compared using the same units) will dominate
 
-	Balanced competition means (exactly) no tendency for founder
-	control or for coexistence
+	Balanced competition means (exactly) no tendency for founder control or for coexistence
 
 ----------------------------------------------------------------------
 
 Measuring competitive effects
 
-	It makes sense that we have a range of parameters that give us
-	balanced competition, because we know qualitative changes in
-	dynamics are explained by unitless parameters
+	It makes sense that we have a range of parameters that give us balanced competition, because we know qualitative changes in dynamics are explained by unitless parameters
 
 	What's the unitless parameter here?
 
 		ANS $C = \alpha_{21}\alpha_{12}$
 
-	$C$ measures the relative effect of between-species and
-	within-species competition
+	$C$ measures the relative effect of between-species and within-species competition
 
-		$C=1$ means competition is balanced 
+		$C=1$ means competition is balanced
 
-		$C<1$ means there is more competition within species (tendency
-		for coexistence)
+		$C<1$ means there is more competition within species (tendency for coexistence)
 
-		$C>1$ means there is more competition between species (tendency
-		for founder control)
+		$C>1$ means there is more competition between species (tendency for founder control)
 
 ----------------------------------------------------------------------
 
-
-TSS Unbalanced competition
+ TSS Unbalanced competition
 
 BC
 
-	If two species are competing by using a simple resource, we expect
-	competition to be balanced
+	If two species are competing by using a simple resource, we expect competition to be balanced
 
-		Both $\alpha$s measure the relative effect of the two species on
-		the resource
+		Both $\alpha$s measure the relative effect of the two species on the resource
 
 	In more realistic situations, competition may not be balanced
 
@@ -431,7 +387,7 @@ EC
 
 Coexistence
 
-	Coexistence \emph{may} occur when $C<1$
+	Coexistence *may* occur when $C<1$
 
 	POLL  Why might individuals have relatively weaker competitive interactions with members of the other species?
 
@@ -489,7 +445,7 @@ DOUBLEFIG competition/coexist.comp.Rout-0.pdf competition/coexist.comp.Rout-1.pd
 
 Founder control
 
-	Founder control \emph{may} occur when $C>1$
+	Founder control *may* occur when $C>1$
 
 	POLL  Why might individuals have relatively stronger competitive interactions with members of the other species?
 
@@ -497,8 +453,7 @@ Founder control
 
 			ANS Example: dogs and leopards
 
-		ANS Organisms might change the environment in a way that favors
-		their own species
+		ANS Organisms might change the environment in a way that favors their own species
 
 			ANS Example: trees and grasses
 
@@ -568,21 +523,17 @@ Founder control can be complicated
 
 WFIG 0.6 competition/mutual.comp.Rout-4.pdf
 
-	Founder control really means each species can win with a \emph{big
-	enough} head start
+	Founder control really means each species can win with a *big enough* head start
 
 ----------------------------------------------------------------------
 
 Results of competition
 
-	$C$ measures the relative effect of each species on each other, but
-	it doesn't reflect growth rates or how strongly each species is
-	affected by competition
+	$C$ measures the relative effect of each species on each other, but it doesn't reflect growth rates or how strongly each species is affected by competition
 
-	$C$ may stay (about) the same, even as we switch conditions so that
-	one or the other species dominates
+	$C$ may stay (about) the same, even as we switch conditions so that one or the other species dominates
 
-	POLL  $C$ tells us what will happen \emph{if} neither species is dominating. What are the possible results, other than dominance? What are the possible results, other than dominance?
+	POLL  $C$ tells us what will happen *if* neither species is dominating. What are the possible results, other than dominance? What are the possible results, other than dominance?
 
 		ANS Founder effects, neutrality or coexistence
 
@@ -594,70 +545,57 @@ SEC Population-level interactions
 
 TSS Invasion theory
 
-	The competitive relationship between two species can be
-	investigated by studying two \textbf{invasion} scenarios:
+	The competitive relationship between two species can be investigated by studying two **invasion** scenarios:
 
-	What happens if one species is established, and the other one tries
-	to invade (ie., some individuals are introduced)?
+	What happens if one species is established, and the other one tries to invade (ie., some individuals are introduced)?
 
 		ANS Dominance occurs when one species can invade the other
 
 		ANS Coexistence occurs when each species can invade the other
 
-		ANS Founder control occurs when neither species can invade the
-		other
+		ANS Founder control occurs when neither species can invade the other
 
 ----------------------------------------------------------------------
 
 Allee effects
 
-	This analysis assumes that species that can be successful under a
-	certain competitive environment can also invade that environment
+	This analysis assumes that species that can be successful under a certain competitive environment can also invade that environment
 
 	That is, it neglects Allee effects
 
 	Would this assumption work with Allee effects?
 
-		ANS No. With Allee effects a species may be able to do well if established, but not be able to ``invade" if it's rare
+		ANS No. With Allee effects a species may be able to do well if established, but not be able to "invade" if it's rare
 
 ----------------------------------------------------------------------
 
 Competitive results
 
-	The competitive effect felt by species 1 is measured by $\tilde
-	N_1$ 
+	The competitive effect felt by species 1 is measured by $\tilde N_1$
 
-	The \emph{amount} of competition needed for species 1 to be at
-	equilibrium is:
+	The *amount* of competition needed for species 1 to be at equilibrium is:
 
 		ANS $\tilde N_1 = K_1$
 
-	The amount of competition species 1 feels when trying to invade a
-	population of species 2 is:
+	The amount of competition species 1 feels when trying to invade a population of species 2 is:
 
 		ANS $\tilde N_1 = \alpha_{21} N_2$
 
 		ANS = $\alpha_{21} K_2$, if species 2 is at equilibrium
 
-	If species 1 feels more competition from invading species two than
-	it feels at its own equilibrium, it cannot invade.   And
-	\textbf{conversely}.
+	If species 1 feels more competition from invading species two than it feels at its own equilibrium, it cannot invade.   And **conversely**.
 
 ----------------------------------------------------------------------
 
 Population-level competitive effects
 
-	The population-level competitive effect of species 2 on species one
-	is $E_{21} \equiv \alpha_{21} K_2/K_1$
+	The population-level competitive effect of species 2 on species one is $E_{21} \equiv \alpha_{21} K_2/K_1$
 
-	This is the unitless ratio of the two measures of effect on
-	species 1 from the previous slide.
+	This is the unitless ratio of the two measures of effect on species 1 from the previous slide.
 
-	The two values of $E$ determine the competitive dynamics between
-	the two species.
+	The two values of $E$ determine the competitive dynamics between the two species.
 
-	If $E_{21} > 1$ species 2 can exclude species 1 (species 1 cannot
-	invade).  And \textbf{conversely}.
+	If $E_{21} > 1$ species 2 can exclude species 1 (species 1 cannot invade).  And **conversely**.
 
 ----------------------------------------------------------------------
 
@@ -668,9 +606,8 @@ Results of competition
 		ANS We expect coexistence
 
 	If both $E$s are $>1$, they both exclude each other
-	
-		ANS which species wins will depend on starting conditions:
-		founder control
+
+		ANS which species wins will depend on starting conditions: founder control
 
 	If one $E$ is $>1$, the large-$E$ species can exclude the other
 
@@ -690,8 +627,7 @@ FIG competition/bifurcation.Rout-1.pdf
 
 ----------------------------------------------------------------------
 
-
-PSLIDE Results of competition
+ PSLIDE Results of competition
 
 FIG competition/bifurcation.Rout-2.pdf
 
@@ -724,51 +660,44 @@ FIG competition/bifurcation.Rout-6.pdf
 Measuring competition
 
 	$\alpha$ measures competitive effects at the individual level
-	
+
 		has units (ratios of types of individuals)
 
-	$E$ measures competitive effects at the population level, using
-	equilibrium populations
+	$E$ measures competitive effects at the population level, using equilibrium populations
 
 		unitless
 
-	$C = \alpha_{21}\alpha_{12} = E_{21} E_{12}$ 
+	$C = \alpha_{21}\alpha_{12} = E_{21} E_{12}$
 
-		$C$ tells us: do the species have a \emph{tendency} for founder
-		control or coexistence?
+		$C$ tells us: do the species have a *tendency* for founder control or coexistence?
 
 	For specific conditions, we also need to know values of $E$
 
 		Each species may dominate when conditions are good for it
 
-		We see the tendency for founder control or coexistence in
-		intermediate conditions
+		We see the tendency for founder control or coexistence in intermediate conditions
 
 ----------------------------------------------------------------------
 
 Neutral competition
 
-	If competition is balanced, and neither species dominates, this is
-	called neutral competition
+	If competition is balanced, and neither species dominates, this is called neutral competition
 
 	No tendency for either species to win
 
 	No tendency for founder control or for coexistence
 
-	If there's any small difference between the species, one may
-	dominate
+	If there's any small difference between the species, one may dominate
 
-	Even if there's no difference, one should win eventually, by random
-	``drift"
+	Even if there's no difference, one should win eventually, by random "drift"
 
 ----------------------------------------------------------------------
 
-Founder control 
+Founder control
 
 	Up until now, we've thought of founder control as a single outcome
 
-	But from the point of view of the competing species, it's pretty
-	important which one of them gets control
+	But from the point of view of the competing species, it's pretty important which one of them gets control
 
 	POLL  What factors determine who gets control?
 
@@ -776,7 +705,7 @@ Founder control
 
 		ANS Initial maximum growth rate
 
-		ANS How strongly they affect each other 
+		ANS How strongly they affect each other
 
 ----------------------------------------------------------------------
 
@@ -800,14 +729,11 @@ DOUBLEFIG competition/rmutual.comp.Rout-0.pdf competition/rmutual.comp.Rout-1.pd
 
 Competitive exclusion and biodiversity
 
-	Two species that use resources the same way cannot co-exist in a
-	stable environment in the long term due to their competitive
-	dynamics
+	Two species that use resources the same way cannot co-exist in a stable environment in the long term due to their competitive dynamics
 
-	This statement can be justified mathematically, and it has
-	important implications for real populations \ldots\
-	
-	\ldots but it must also break down 
+	This statement can be justified mathematically, and it has important implications for real populations \ldots\
+
+	\ldots but it must also break down
 
 	POLL  How? Why do we observe species co-existing?
 
@@ -815,8 +741,6 @@ Competitive exclusion and biodiversity
 
 		ANS The environment may not be stable
 
-		ANS Co-existence may not be ``long term"!
+		ANS Co-existence may not be "long term"!
 
-		ANS There may be stabilizing factors outside competitive dynamics
-		(e.g., natural enemies)
-
+		ANS There may be stabilizing factors outside competitive dynamics (e.g., natural enemies)

@@ -36,8 +36,7 @@ Infectious disease
 
 	Huge impacts on ecological interactions
 
-	A form of exploitation, but doesn't fit well into our previous
-	modeling framework
+	A form of exploitation, but doesn't fit well into our previous modeling framework
 
 		How many people are there?
 
@@ -53,18 +52,15 @@ Disease agents
 
 	Disease agents vary tremendously:
 
-		Most \textbf{viruses} have just a handful of genes that allow
-		them to hijack a cell and get it to make virus copies
+		Most **viruses** have just a handful of genes that allow them to hijack a cell and get it to make virus copies
 
 			ANS \scv, influenza virus, HIV, measles
 
-		\textbf{Bacteria} are independent, free-living cells with
-		hundreds or thousands of chemical pathways
+		**Bacteria** are independent, free-living cells with hundreds or thousands of chemical pathways
 
 			ANS Tuberculosis, anthrax, pertussis
 
-		\textbf{Eukaryotic} pathogens are nucleated cells who are more
-		closely related to you than they are to bacteria
+		**Eukaryotic** pathogens are nucleated cells who are more closely related to you than they are to bacteria
 
 			ANS Malaria, intestinal worms, trichomoniasis
 
@@ -90,8 +86,7 @@ FIG webpix/sporozoite.jpg
 
 Microparasites
 
-	For infections with small pathogens (viruses and bacteria), we don't
-	attempt to count pathogens, but instead divide disease into stages
+	For infections with small pathogens (viruses and bacteria), we don't attempt to count pathogens, but instead divide disease into stages
 
 		Latently infected
 
@@ -103,20 +98,17 @@ Microparasites
 
 Microparasite models
 
-	We model microparasites by counting the number of hosts in various
-	\textbf{states}:
+	We model microparasites by counting the number of hosts in various **states**:
 
-		\textbf{Susceptible} individuals can become infected
+		**Susceptible** individuals can become infected
 
-		\textbf{Infectious} individuals are infected and can infect others
+		**Infectious** individuals are infected and can infect others
 
-		\textbf{Resistant} individuals are not infected and cannot become
-		infected
+		**Resistant** individuals are not infected and cannot become infected
 
 	More complicated models can include other states
 
-		e.g., latently infected hosts who are infected with the pathogen but
-		cannot yet infect others
+		e.g., latently infected hosts who are infected with the pathogen but cannot yet infect others
 
 		Not doing that this year
 
@@ -129,7 +121,7 @@ BC
 	Models are the tools that we use to connect scales:
 
 		individuals to populations
-		
+
 		single actions to trends through time
 
 NC
@@ -144,8 +136,7 @@ EC
 
 TSEC Rate of spread
 
-	POLL  For many diseases, especially new diseases, we can \emph{observe}
-	and \emph{estimate} $r$. | What is r?
+	POLL  For many diseases, especially new diseases, we can *observe* and *estimate* $r$. | What is r?
 
 		ANS Instantaneous rate of increase (per capita)
 
@@ -153,8 +144,7 @@ TSEC Rate of spread
 
 			ANS Gives the exponential rate of spread
 
-	POLL  Want to know what factors contribute to that, and how it relates to
-	\R. | What is R in a disease model?
+	POLL  Want to know what factors contribute to that, and how it relates to \R. | What is R in a disease model?
 
 		ANS number of new cases per case
 
@@ -230,7 +220,7 @@ Instantaneous rate of growth $r$
 
 		ANS Birth rate
 
-			ANS Instantaneous rate of a case producing new cases 
+			ANS Instantaneous rate of a case producing new cases
 
 			ANS [case/(case $\cdot$ time]
 
@@ -242,11 +232,10 @@ Instantaneous rate of growth $r$
 
 	How do you think we estimate?
 
-		ANS We estimate $r$ from the population-level
-		increase in disease
-		
+		ANS We estimate $r$ from the population-level increase in disease
+
 		ANS and $d$ as $1/D$, the duration of infectiousness
-		
+
 			ANS Then we use that to estimate $b = d+r$
 
 		ANS Models go both directions!
@@ -257,7 +246,7 @@ Instantaneous rate of growth $r$
 
 ONSLIDE Finite rate of growth $\lambda$
 
-	Why do we want this? 
+	Why do we want this?
 
 		ANS to communicate with policy-makers or the public
 
@@ -289,7 +278,7 @@ Reproductive number $\R$
 
 		ANS Expected number of new cases per case over the lifetime of a case
 
-	Why do we want this? 
+	Why do we want this?
 
 		ANS An important measure of how hard the epidemic will be to stop
 
@@ -327,11 +316,9 @@ ONSLIDE Generation intervals
 
 BC
 
-	Researchers try to estimate the \emph{proportion} of transmission
-	that happens for different \textbf{ages of infection}
+	Researchers try to estimate the *proportion* of transmission that happens for different **ages of infection**
 
-	How long from the time you are \emph{infected} to the time you
-	\emph{infect someone else}?
+	How long from the time you are *infected* to the time you *infect someone else*?
 
 	Analogous to a life table
 
@@ -363,7 +350,7 @@ BC
 
 		How are we measuring danger?
 
-		\emph{What do we already know?}
+		*What do we already know?*
 
 NC
 
@@ -383,14 +370,11 @@ ONSLIDE Generation time and risk
 
 	If we know $\R$, what does the generation time tell us about $r$?
 
-		ANS The faster the generations (small $\hat G$), the faster the
-		exponential growth (large $r$)
+		ANS The faster the generations (small $\hat G$), the faster the exponential growth (large $r$)
 
 	If we know $r$, what does the generation time tell us about $\R$?
 
-		ANS The faster the generations (small $\hat G$), the
-		\emph{smaller} the strength of the epidemic (small reproductive
-		number $\R$)
+		ANS The faster the generations (small $\hat G$), the *smaller* the strength of the epidemic (small reproductive number $\R$)
 
 	$\R = \exp(r \hat G)$
 
@@ -434,8 +418,7 @@ ONSLIDE Generation time and risk
 
 ----------------------------------------------------------------------
 
-
-TSEC Single-epidemic model
+ TSEC Single-epidemic model
 
 PRESENT WIDEFIG boxes/sir.np.three.pdf
 
@@ -463,8 +446,7 @@ BC
 
 	POLL  What happens in the long term if we introduce an infectious individual?
 
-		ANS There \emph{may be} an \textbf{epidemic} -- an outbreak of
-		disease
+		ANS There *may be* an **epidemic** -- an outbreak of disease
 
 		ANS Disease burns out
 
@@ -490,8 +472,7 @@ Interpreting
 
 			ANS Could depend on season, or immunity \ldots
 
-		ANS Demographic stochasticity: if we only start with one
-		individual, we expect an element of chance
+		ANS Demographic stochasticity: if we only start with one individual, we expect an element of chance
 
 	Why doesn't everyone get infected?
 
@@ -503,8 +484,7 @@ ONSLIDE Implementing the model
 
 BC
 
-	The {simplest} way to implement this conceptual
-	model is with differential equations:
+	The {simplest} way to implement this conceptual model is with differential equations:
 
 		$$\frac{dS}{dt}  =  - \beta \frac{SI}{N} $$
 
@@ -526,7 +506,7 @@ Quantities
 
 CLASS WIDEFIG boxes/sir.three.pdf
 
-\textbf{State variables}
+**State variables**
 
 	$S, I, R, N$: [people] or [people/ha]
 
@@ -535,19 +515,15 @@ CLASS WIDEFIG boxes/sir.three.pdf
 
 CONT Quantities
 
-\textbf{Parameters}
+**Parameters**
 
-	Susceptible people have \textbf{potentially effective} contacts at rate
-	$\beta$ (units [1/time])
+	Susceptible people have **potentially effective** contacts at rate $\beta$ (units [1/time])
 
-		These are contacts that would lead to infection if the person
-		contacted is infectious
+		These are contacts that would lead to infection if the person contacted is infectious
 
-		Total infection rate is $\beta I/N$, because $I/N$ is the
-		proportion of the population infectious
+		Total infection rate is $\beta I/N$, because $I/N$ is the proportion of the population infectious
 
-	Infectious people recover at \emph{per capita}
-	rate $\gamma$ (units [1/time])
+	Infectious people recover at *per capita* rate $\gamma$ (units [1/time])
 
 		Total recovery rate is $\gamma I$
 
@@ -568,7 +544,7 @@ APRIL REPSLIDE Implementing the model
 	This is a Hamiltonian dynamical system
 
 		ANS Apply Principle of Least Action
-	
+
 ----------------------------------------------------------------------
 
 APRIL Principle of Least Action
@@ -577,8 +553,7 @@ APRIL Principle of Least Action
 
 		$$ \mathbf{q} : \mathbf{R} \to \mathbf{R}^N $$
 
-		$$ \mathcal{S}[\mathbf{q}, t_1, t_2] 
-= \int_{t_1}^{t_2} L(\mathbf{q}(t),\mathbf{\dot{q}}(t), t) dt $$
+		$$ \mathcal{S}[\mathbf{q}, t_1, t_2] = \int_{t_1}^{t_2} L(\mathbf{q}(t),\mathbf{\dot{q}}(t), t) dt $$
 
 	Then:
 
@@ -588,8 +563,7 @@ APRIL Principle of Least Action
 
 APRIL Hamilton's equation of motion
 
-
-	Write down the Lagrangian energy:
+ Write down the Lagrangian energy:
 
 		$$ E_{\cal L}(\boldsymbol{q},\boldsymbol{\dot q},t)\, \stackrel{\text{def}}{=}\, \sum^n_{i=1} \dot q^i \frac{\partial {\cal L}}{\partial \dot q^i} - {\cal L} $$
 
@@ -611,8 +585,7 @@ NCC
 
 Calculate the (maximal) Lyapunov exponent as:
 
-	$$ \lambda = \lim_{t \to \infty} \lim_{|\delta \mathbf{Z}_0| \to 0}
-	\frac{1}{t} \ln\frac{| \delta\mathbf{Z}(t)|}{|\delta \mathbf{Z}_0|} $$
+	$$ \lambda = \lim_{t \to \infty} \lim_{|\delta \mathbf{Z}_0| \to 0} \frac{1}{t} \ln\frac{| \delta\mathbf{Z}(t)|}{|\delta \mathbf{Z}_0|} $$
 
 EC
 
@@ -644,41 +617,33 @@ DOUBLEFIG sims/burnouts.plots.Rout-0.pdf sims/burnouts.plots.Rout-4.pdf
 
 Basic reproductive number
 
-	POLL  What \emph{unitless} parameter can you make from the model above?
-	How can you make a unitless parameter reflecting disease spread?
+	POLL  What *unitless* parameter can you make from the model above? How can you make a unitless parameter reflecting disease spread?
 
-		ANS $\Ro = \beta D = \beta/\gamma$ is the \textbf{basic
-		reproductive number}
+		ANS $\Ro = \beta D = \beta/\gamma$ is the **basic reproductive number**
 
-		ANS The \emph{potential} number of infections caused by an
-		average infectious individual
+		ANS The *potential* number of infections caused by an average infectious individual
 
-			ANS That is: the number they would cause on average if
-			everyone else were susceptible
+			ANS That is: the number they would cause on average if everyone else were susceptible
 
-		ANS The product of the rate $\beta$ (units [1/t]) and the
-		duration $D$ ([t])
+		ANS The product of the rate $\beta$ (units [1/t]) and the duration $D$ ([t])
 
 ----------------------------------------------------------------------
 
 Basic reproductive number implications
 
-	POLL  What happens early in the epidemic if $\Ro>1$?
-	What happens early in the epidemic if Ro>1?
+	POLL  What happens early in the epidemic if $\Ro>1$? What happens early in the epidemic if Ro>1?
 
 		ANS Number of infected individuals grows exponentially
 
 	What happens early in the epidemic if $\Ro<1$?
 
-		ANS Number of infected individuals does not grow (disease cannot
-		invade)
+		ANS Number of infected individuals does not grow (disease cannot invade)
 
 ----------------------------------------------------------------------
 
 Effective reproductive number
 
-	The effective reproductive number gives the number of new infections
-	per infectious individual in a partially susceptible population:
+	The effective reproductive number gives the number of new infections per infectious individual in a partially susceptible population:
 
 		ANS $\Reff = \Ro S/N$
 
@@ -710,7 +675,7 @@ TSS Epidemic size
 
 			ANS More susceptibles leads to a bigger epidemic
 
-			ANS \ldots and \emph{fewer} susceptibles at the end
+			ANS \ldots and *fewer* susceptibles at the end
 
 		ONLINE ANS The number of infected individuals at the beginning of the epidemic
 
@@ -719,7 +684,7 @@ TSS Epidemic size
 
 ----------------------------------------------------------------------
 
-Overshoot 
+Overshoot
 
 BC
 
@@ -749,10 +714,9 @@ Ebola example
 
 BC
 
-	In September, the US CDC predicted ``as many as'' 1.5 million Ebola
-	cases in Liberia by January
+	In September, the US CDC predicted "as many as" 1.5 million Ebola cases in Liberia by January
 
-	In fact, their model predicted many \emph{more} cases than that by April
+	In fact, their model predicted many *more* cases than that by April
 
 	What happened?
 
@@ -802,9 +766,7 @@ TSEC Recurrent epidemic models
 
 BC
 
-	POLL 
-	If epidemics tend to burn out, why do we often see repeated
-	epidemics?
+	POLL If epidemics tend to burn out, why do we often see repeated epidemics?
 
 		ANS People might lose immunity
 
@@ -876,8 +838,7 @@ Equilibrium
 
 		One case per case
 
-		Number of susceptibles at equilibrium determined by the number required
-		to keep infection in balance
+		Number of susceptibles at equilibrium determined by the number required to keep infection in balance
 
 			$S/N = 1/\Ro$
 
@@ -901,15 +862,14 @@ CONT Equilibrium
 
 Reciprocal control
 
-	What happens to \emph{equilibrium} if we protect susceptibles (move them to $R$ class)?
+	What happens to *equilibrium* if we protect susceptibles (move them to $R$ class)?
 
 		ANS Equation for $dI/dt$ does not change
 
 		ANS Number of susceptibles at equilibrium does not change
 
-		ANS Fewer susceptibles removed by infection (some are removed
-		by us)
-		
+		ANS Fewer susceptibles removed by infection (some are removed by us)
+
 		ANS Less disease
 
 	What else could happen?
@@ -924,18 +884,15 @@ Reciprocal control
 
 Reciprocal control
 
-	POLL  What happens if we remove infectious individuals at a constant rate (find them and cure them or isolate them)?
-	What happens if we remove infectious individuals at a constant rate?
+	POLL  What happens if we remove infectious individuals at a constant rate (find them and cure them or isolate them)? What happens if we remove infectious individuals at a constant rate?
 
 		ANS We need more susceptibles to balance $dI/dt$
 
 		ANS If we have more susceptibles, then per capita replenishment goes down
 
-			ANS So the number of infectious individuals required for balance goes
-			down
+			ANS So the number of infectious individuals required for balance goes down
 
-		ANS If we remove infectious individuals fast enough, the infection could
-		go extinct
+		ANS If we remove infectious individuals fast enough, the infection could go extinct
 
 		CORRECTION $\Ro \leq 1$, after control measures
 
@@ -955,14 +912,13 @@ DOUBLEPDF sims/recurrent.plots.Rout
 
 Tendency to oscillate
 
-	``Closed-loop'' SIR models (ie., with births or loss of immunity):
+	"Closed-loop" SIR models (ie., with births or loss of immunity):
 
 		Tend to oscillate
 
 		Oscillations tend to be damped
 
-			System reaches an \textbf{endemic} equilibrium -- disease
-			persists
+			System reaches an **endemic** equilibrium -- disease persists
 
 ----------------------------------------------------------------------
 
@@ -986,8 +942,7 @@ Persistent oscillations
 
 BC
 
-	POLL  If oscillations tend to be damped in simple models, why do they
-	persist in real life?
+	POLL  If oscillations tend to be damped in simple models, why do they persist in real life?
 
 		ANS Weather
 
@@ -1000,7 +955,7 @@ BC
 		ANS Demographic stochasticity
 
 		ANS Changes in Behaviour
-		
+
 			ANS People are more careful when disease levels are high
 
 		ANS Pathogen mutations
@@ -1049,14 +1004,11 @@ FIG dd/covid_post.Rout-2.pdf
 
 TSEC Reproductive numbers and risk
 
-	At equilibrium, the proportion of people who are susceptible to
-	disease should be approximately $S/N = 1/\Ro$
+	At equilibrium, the proportion of people who are susceptible to disease should be approximately $S/N = 1/\Ro$
 
-	Proportion ``affected'' (infectious or immune) should be
-	approximately $V/N = 1-1/\Ro$
+	Proportion "affected" (infectious or immune) should be approximately $V/N = 1-1/\Ro$
 
-	If you have a single, fast epidemic, the size is also predicted by
-	\Ro.
+	If you have a single, fast epidemic, the size is also predicted by \Ro.
 
 ----------------------------------------------------------------------
 
@@ -1074,11 +1026,9 @@ DOUBLEPDF sims/fs.Rout
 
 Examples
 
-	Ronald Ross predicted 100 years ago that reducing mosquito densities
-	by a factor of 5 or so would \emph{eliminate} malaria
+	Ronald Ross predicted 100 years ago that reducing mosquito densities by a factor of 5 or so would *eliminate* malaria
 
-	Gradual disappearance of polio, typhoid, etc., without risk factors
-	going to zero
+	Gradual disappearance of polio, typhoid, etc., without risk factors going to zero
 
 	Eradication of smallpox!
 
@@ -1086,35 +1036,29 @@ Examples
 
 Threshold for elimination
 
-	What proportion of the population should be vaccinated to eliminate
-	a disease?
+	What proportion of the population should be vaccinated to eliminate a disease?
 
-		ANS Transmission should be reduced by a factor of $\R$, so at least
-		fraction $1-1/\R$ should be vaccinated (effectively)
+		ANS Transmission should be reduced by a factor of $\R$, so at least fraction $1-1/\R$ should be vaccinated (effectively)
 
-			ANS You may need to give vaccines to a larger fraction, since they
-			don't always work
+			ANS You may need to give vaccines to a larger fraction, since they don't always work
 
 ----------------------------------------------------------------------
 
-Examples: 
+Examples:
 
 	Polio has an $\Ro$ of about 5.
 
-	POLL  What proportion of the population
-	should be vaccinated to eliminate polio?
+	POLL  What proportion of the population should be vaccinated to eliminate polio?
 
 		ANS At least 1-1/5 = 80%
 
 		ANS Kind of worked in much of the world
 
-	Measles has an $\Ro$ of about 20. What proportion of the population
-	should be vaccinated to eliminate measles?
+	Measles has an $\Ro$ of about 20. What proportion of the population should be vaccinated to eliminate measles?
 
 		ANS At least 1-1/20 = 95%
 
-	If gonorrhea has an $\Ro$ of about 2, what proportion of unprotected sexual
-	encounters should be protected to eliminate gonorrhea?
+	If gonorrhea has an $\Ro$ of about 2, what proportion of unprotected sexual encounters should be protected to eliminate gonorrhea?
 
 		ANS At least 1-1/2 = 50%
 
@@ -1126,9 +1070,9 @@ Persistence of infectious disease
 
 	Why have infectious diseases persisted?
 
-		The pathogens \emph{evolve}
+		The pathogens *evolve*
 
-		Human populations are \textbf{heterogeneous}
+		Human populations are **heterogeneous**
 
 			People differ in: nutrition, exposure, access to care
 
@@ -1140,22 +1084,19 @@ Persistence of infectious disease
 
 Heterogeneity and persistence
 
-	Heterogeneity \emph{increases} \Ro
+	Heterogeneity *increases* \Ro
 
-		When disease is rare, it is concentrated in the most vulnerable
-		populations 
+		When disease is rare, it is concentrated in the most vulnerable populations
 
-			Cases per case is high	
+			Cases per case is high
 
 			Elimination is harder
 
 	Marginal populations
 
-		Heterogeneity could make it easier to concentrate on the most
-		vulnerable populations and eliminate disease
+		Heterogeneity could make it easier to concentrate on the most vulnerable populations and eliminate disease
 
-		Humans rarely do this, however: the populations that need the
-		most support typically have the least access
+		Humans rarely do this, however: the populations that need the most support typically have the least access
 
 ----------------------------------------------------------------------
 TSEC Pathogen aggressiveness
@@ -1178,14 +1119,11 @@ FIG life_history/frontier.Rout-2.pdf
 
 Which strain will win?
 
-	If the competing strains produce similar immune responses, this is
-	exactly like equal competition: infections are competing for a
-	single resource:
+	If the competing strains produce similar immune responses, this is exactly like equal competition: infections are competing for a single resource:
 
 		ANS Susceptible humans
 
-	The winner will be the strain that has the highest ``carrying
-	capacity'':
+	The winner will be the strain that has the highest "carrying capacity":
 
 		ANS Removes the largest number from susceptible pool
 
@@ -1193,8 +1131,7 @@ Which strain will win?
 
 		ANS This could be more or less deadly
 
-		ANS Removal by killing and removal by recovery have similar
-		effects on the virus
+		ANS Removal by killing and removal by recovery have similar effects on the virus
 
 ----------------------------------------------------------------------
 
@@ -1226,8 +1163,7 @@ NC
 
 	Pathogen will evolve to maximize \Ro.
 
-	Pattern does not depend on whether duration $D$ is ended by host death, or
-	by immune system clearing the pathogen
+	Pattern does not depend on whether duration $D$ is ended by host death, or by immune system clearing the pathogen
 
 EC
 
@@ -1235,8 +1171,7 @@ EC
 
 Human evolution
 
-	We have evolved very good immune systems, but we can't always stay ahead of
-	the viruses
+	We have evolved very good immune systems, but we can't always stay ahead of the viruses
 
 	Should people evolve to favor the spread of more or less dangerous viruses?
 
@@ -1252,11 +1187,10 @@ Human evolution
 
 Omicron example
 
-	Omicron spreads \emph{much} better than earlier \scv\ viruses
+	Omicron spreads *much* better than earlier \scv\ viruses
 
 	It does less well in the lungs and better in the upper airways
 
 	\scv\ apparently evolved to be less dangerous
 
 		This is a pattern, but not a guarantee
-

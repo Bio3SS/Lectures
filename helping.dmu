@@ -1,4 +1,3 @@
-
 EXTRA
 
 Done in haste. Fill in. More tables and more discussion of game theory strategy.
@@ -15,13 +14,13 @@ APRIL Pop quiz
 
 	Paper and pen, no calculator
 
-	Write your name and \emph{macid} across the top
+	Write your name and *macid* across the top
 
 		Not your student number
 
 	Now write the date
 
-		The date is \emph{very important}
+		The date is *very important*
 
 		Today's date is 1 Apr 2023
 
@@ -51,8 +50,7 @@ The fight to surivive
 
 	Exploitation is using other organisms as resources
 
-	But positive interactions have shaped the living world just as strongly as
-	antagonistic interactions
+	But positive interactions have shaped the living world just as strongly as antagonistic interactions
 
 ----------------------------------------------------------------------
 
@@ -64,12 +62,11 @@ REMARK Mostly to illustrate non-mutualistic interactions (another slide is comin
 
 Positive interactions
 
-	We will refer to interactions that benefit both sides as \textbf{mutualistic}
+	We will refer to interactions that benefit both sides as **mutualistic**
 
-		People often use \textbf{mutualism} specifically to describe interactions
-		between different species
+		People often use **mutualism** specifically to describe interactions between different species
 
-		\textbf{Cooperation} is a more general term
+		**Cooperation** is a more general term
 
 ----------------------------------------------------------------------
 
@@ -81,8 +78,7 @@ FIG webpix/mara.jpeg
 
 The influence of mutualism
 
-	Mutualistic and cooperative processes have strongly shaped all of the life
-	that we see
+	Mutualistic and cooperative processes have strongly shaped all of the life that we see
 
 	Between-species cooperation
 
@@ -144,8 +140,7 @@ Example: Alarming
 
 	Individuals who spot predators may give alarm calls
 
-	These benefit other individuals who need to worry about the same
-	predators
+	These benefit other individuals who need to worry about the same predators
 
 		Commonly see both within- and between- species
 
@@ -189,11 +184,9 @@ Prisoners dilemma
 
 BC
 
-	The prisoners' dilemma is a parable for why cooperation can be hard to
-	maintain
+	The prisoners' dilemma is a parable for why cooperation can be hard to maintain
 
-	Two prisoners both know that they will be rewarded for speaking to the
-	police, but will be hurt if the other prisoner speaks to the police
+	Two prisoners both know that they will be rewarded for speaking to the police, but will be hurt if the other prisoner speaks to the police
 
 	What should a selfish prisoner do?
 
@@ -211,8 +204,7 @@ Co-ordination and cheating
 
 BC
 
-	The prisoners' dilemma provides a starting point for thinking about two
-	common problems in mutualistic interactions
+	The prisoners' dilemma provides a starting point for thinking about two common problems in mutualistic interactions
 
 		Co-ordination: how does cooperation start?
 
@@ -228,35 +220,29 @@ EC
 
 Colicin
 
-	Many bacteria have the ability to produce a toxin called “colicin”, which
-	they release into the environment under certain circumstances 
+	Many bacteria have the ability to produce a toxin called “colicin”, which they release into the environment under certain circumstances
 
-	These “producers” are not killed by the colicin, but “sensitive” relatives
-	are, giving producers an advantage
+	These “producers” are not killed by the colicin, but “sensitive” relatives are, giving producers an advantage
 
 	What does this have to do with co-operation?
 
-		ANS When bacteria produce colicin, they are helping any “resistant”
-		bacteria (not killed by colicin) in their area
+		ANS When bacteria produce colicin, they are helping any “resistant” bacteria (not killed by colicin) in their area
 
 ----------------------------------------------------------------------
 
 Colicin dynamics
 
-	Assume that producing colicin has a cost, and that resisting colicin has a
-	separate cost
+	Assume that producing colicin has a cost, and that resisting colicin has a separate cost
 
-	A population of sensitive bacteria is invaded by a population of producers 
+	A population of sensitive bacteria is invaded by a population of producers
 
 		Killed off by toxin
 
 	What might happen next?
 
-		ANS resistant bacteria might successfully invade the producers (they are
-		more efficient)
+		ANS resistant bacteria might successfully invade the producers (they are more efficient)
 
-		ANS sensitive bacteria might successfully invade the resisters (same
-		reason)
+		ANS sensitive bacteria might successfully invade the resisters (same reason)
 
 		ANS producers might invade again!
 
@@ -280,13 +266,12 @@ Obstacles
 
 		ANS Individuals of the same species are my strongest competitors
 
-		ANS There are less likely to be strong relative advantages (things I can
-		do that you can't)
+		ANS There are less likely to be strong relative advantages (things I can do that you can't)
 
 	What are some possible explanations?
 
 		NOANS
-	
+
 ----------------------------------------------------------------------
 
 Absence of cost
@@ -295,7 +280,7 @@ BCC
 
 	Behaviour that helps others may also help the focal individual
 
-	Alarm calls may have evolved to communicate with \emph{predators}
+	Alarm calls may have evolved to communicate with *predators*
 
 		ANS I've seen you, don't bother me
 
@@ -319,8 +304,7 @@ SLIDEHEAD Co-ordination and cheating
 
 		ANS Not really, cheaters could rely on others to spot the predators
 
-		ANS If all of the other zebra are watching for predators, I can just
-		watch the other zebra 
+		ANS If all of the other zebra are watching for predators, I can just watch the other zebra
 
 ----------------------------------------------------------------------
 
@@ -328,8 +312,7 @@ Group selection
 
 	Costly behaviours might be selected for at the level of groups
 
-	Groups where cheaters arise might eventually be out-competed by groups where
-	they don't
+	Groups where cheaters arise might eventually be out-competed by groups where they don't
 
 	Depends on the effective level at which natural selection is acting
 
@@ -337,7 +320,7 @@ Group selection
 
 Kin selection
 
-	Costly behaviours can be selected if they benefit \emph{relatives} (kin)
+	Costly behaviours can be selected if they benefit *relatives* (kin)
 
 		Inclusive fitness
 
@@ -367,16 +350,15 @@ Hamilton's rule
 
 ----------------------------------------------------------------------
 
-EXTRA CSLIDE Review: Lifetime fitness 
+EXTRA CSLIDE Review: Lifetime fitness
 
 ADD This was a proposed April joke, but I did the pop quiz in 2024
 
 ----------------------------------------------------------------------
 
-Limitations 
+Limitations
 
-	Hamilton's rule suggests that pure altruism (paying a cost for others) can
-	be selected for
+	Hamilton's rule suggests that pure altruism (paying a cost for others) can be selected for
 
 	It is hard to apply Hamilton's rule quantitatively
 
@@ -384,8 +366,7 @@ Limitations
 
 	What is the effective value of “relatedness”?
 
-		How much \emph{more} related is the altruist to the beneficiary than to
-		the average individual in the relevant population
+		How much *more* related is the altruist to the beneficiary than to the average individual in the relevant population
 
 	Why do we assume we're always competing with a relevant population?
 
@@ -433,13 +414,11 @@ Kin viscosity
 
 BC
 
-	Kin viscosity is the idea that any same-species individuals you encounter
-	are likely to be related
+	Kin viscosity is the idea that any same-species individuals you encounter are likely to be related
 
 	Activities that benefit the group are likely to favor your fitness
 
-	Many micro-organisms have behaviours that seem to 
-	make use of this:
+	Many micro-organisms have behaviours that seem to make use of this:
 
 		ANS Building biofilms
 
@@ -457,17 +436,15 @@ Gene-level view
 
 	We've thought about the group level and the kin-fitness level
 
-	It might be that \emph{genes} are the right level, though
+	It might be that *genes* are the right level, though
 
-	The real question about whether a gene for helping others will spread is
-	whether those others have that same gene
+	The real question about whether a gene for helping others will spread is whether those others have that same gene
 
 		How would you know?
 
 		Does this select for sets of linked traits?
 
-			ANS A trait that others can recognize, which signals the presence of a
-			co-operator gene
+			ANS A trait that others can recognize, which signals the presence of a co-operator gene
 
 		What about cheating?
 
@@ -489,22 +466,17 @@ Reciprocity
 
 Example: Prisoners' dilemma
 
-	According to simple logic, if you and I are going to play the Prisoners
-	dilemma 10 times, my best strategy is to be selfish
+	According to simple logic, if you and I are going to play the Prisoners dilemma 10 times, my best strategy is to be selfish
 
 		Obviously, whatever you do the 10th time, I should be selfish then
 
-		If I assume you have the same logic about the 10th time, then the same
-		logic applies to the 9th time as well ...
+		If I assume you have the same logic about the 10th time, then the same logic applies to the 9th time as well ...
 
-	In experimental competitions, however, “virtual organisms” with intermediate
-	strategies do best.
+	In experimental competitions, however, “virtual organisms” with intermediate strategies do best.
 
-		This may reflect biology: evolution is not perfect, it is just doing the
-		best that it can
+		This may reflect biology: evolution is not perfect, it is just doing the best that it can
 
-	Additionally, real organisms don't know exactly how many times
-	they will interact
+	Additionally, real organisms don't know exactly how many times they will interact
 
 ----------------------------------------------------------------------
 
@@ -522,7 +494,7 @@ Public goods
 
 		ANS Harder to develop reciprocity
 
-	Widely shared \textbf{public goods} are subject to \textbf{free riding}:
+	Widely shared **public goods** are subject to **free riding**:
 
 		A form of cheating -- I enjoy the benefits of help, but don't myself help
 
@@ -534,9 +506,9 @@ Public goods
 
 Enforcement
 
-	Animals can take steps to \emph{punish} free riders
+	Animals can take steps to *punish* free riders
 
-		Meerkats that don't watch may be driven out 
+		Meerkats that don't watch may be driven out
 
 		lionesses that don't defend territory may be attacked
 
@@ -554,8 +526,7 @@ FIG webpix/crowsMobHawk.jpg
 
 Balance
 
-	If a behaviour helps individuals (like calling to prevent predator
-	harassment), then free riding is unlikely to eliminate it
+	If a behaviour helps individuals (like calling to prevent predator harassment), then free riding is unlikely to eliminate it
 
 	Cheating may be balanced, or eliminated, by kin selection
 
@@ -563,12 +534,9 @@ Balance
 
 Fitness capture
 
-	If evolutionary changes make it harder to cheat, then cooperative behaviours
-	may evolve more efficiently
+	If evolutionary changes make it harder to cheat, then cooperative behaviours may evolve more efficiently
 
-	Many colicin-expressing bacteria are stable; they have configurations that
-	make it hard for them to maintain resistance without at least sometimes
-	producing colicin
+	Many colicin-expressing bacteria are stable; they have configurations that make it hard for them to maintain resistance without at least sometimes producing colicin
 
 ----------------------------------------------------------------------
 
@@ -576,11 +544,9 @@ Social insects
 
 	Some insects are highly social
 
-	Colonies of millions of workers, but all (or virtually all) fitness is via
-	the queen and the drones
+	Colonies of millions of workers, but all (or virtually all) fitness is via the queen and the drones
 
-	Very complex adaptations keep this stable: allowing other very complex
-	adaptations for efficient colonies
+	Very complex adaptations keep this stable: allowing other very complex adaptations for efficient colonies
 
 ----------------------------------------------------------------------
 
@@ -594,13 +560,11 @@ Cellular slime molds
 
 	Are crazy!
 
-	Sometimes act like micro-organisms; sometimes like multi-cellular animals,
-	and sometimes like plants or fungi
+	Sometimes act like micro-organisms; sometimes like multi-cellular animals, and sometimes like plants or fungi
 
 	Individual “amoebas” join up for dispersal and reproduction
 
-		Amoebas that wind up in the stalk of a fruiting body are sacrificing
-		their own reproduction
+		Amoebas that wind up in the stalk of a fruiting body are sacrificing their own reproduction
 
 	A wide variety of mechanisms to make cheating difficult
 
@@ -612,8 +576,7 @@ Cellular slime molds
 
 Modern multi-cellular organisms
 
-	We've been through hundreds of millions of years of evolution since our
-	fitness became linked
+	We've been through hundreds of millions of years of evolution since our fitness became linked
 
 		Kidney cells or muscle cells are absolute, evolutionary dead ends
 
@@ -637,8 +600,7 @@ TSEC Mutualism between species
 
 			ANS Fungi and algae make lichens
 
-			ANS Plants can photosynthesize, but use animals to move themselves or
-			their pollen around
+			ANS Plants can photosynthesize, but use animals to move themselves or their pollen around
 
 	Still need to worry about co-ordination and cheating
 
@@ -652,23 +614,21 @@ One-way help
 
 	Typically no cost to helper
 
-		ANS Since they get no benefit, there is strong selection against
-		paying a cost
+		ANS Since they get no benefit, there is strong selection against paying a cost
 
 	Cheating is not possible in these cases
 
-		ANS \textbf{Beneficiary} is distinct from the helper
+		ANS **Beneficiary** is distinct from the helper
 
 ----------------------------------------------------------------------
 
 Symmetric help
 
-	Things that are poisonous or otherwise hard to eat benefit from looking
-	obvious, so that they don't get attacked
+	Things that are poisonous or otherwise hard to eat benefit from looking obvious, so that they don't get attacked
 
-		They also benefit from looking like \emph{each other}
+		They also benefit from looking like *each other*
 
-		This is called \textbf{Mullerian mimicry}
+		This is called **Mullerian mimicry**
 
 	Co-ordination is not a problem, since each species wants to be recognized
 
@@ -682,8 +642,7 @@ WIDEFIG Heliconius_mimicry.cropped.png
 
 Batesian mimicry
 
-	Similar organisms that are \emph{not} dangerous also benefit from looking
-	like the nasty ones
+	Similar organisms that are *not* dangerous also benefit from looking like the nasty ones
 
 	This is an example of
 
@@ -703,15 +662,13 @@ WIDEFIG webpix/hoverfly_mimic.png
 
 Mixed flocks and schools
 
-	Different species of birds or fish may associate with each other and respond
-	to each others' alarm behaviours
+	Different species of birds or fish may associate with each other and respond to each others' alarm behaviours
 
 		Again, co-ordination is not a problem
 
 		What about free riding?
 
-			ANS It is a problem.
-			Species or individuals could rely on others to be alert
+			ANS It is a problem. Species or individuals could rely on others to be alert
 
 ----------------------------------------------------------------------
 
@@ -733,11 +690,9 @@ Relative advantage
 
 Trading
 
-	Trades based on relative advantage very often have the possibility of
-	cheating
+	Trades based on relative advantage very often have the possibility of cheating
 
-	An organism may take advantage of provided resources without providing a
-	service
+	An organism may take advantage of provided resources without providing a service
 
 		Hummingbirds may drink nectar without spreading pollen
 
@@ -755,10 +710,9 @@ FIG webpix/hummingbird_flower.jpg
 
 Example: ant-plant mutualisms
 
-	Some trees provide resources to ants who live on them and defend them from
-	other things that want to eat them
+	Some trees provide resources to ants who live on them and defend them from other things that want to eat them
 
-	Some of these are highly developed, and \textbf{obligatory} for both species
+	Some of these are highly developed, and **obligatory** for both species
 
 		Ants live nowhere else
 
@@ -774,11 +728,9 @@ CONT Ant-plant mutualisms
 
 		special nectaries and protein sources
 
-	They protect themselves from exploitation by not producing these things
-	unless the ants signal them
+	They protect themselves from exploitation by not producing these things unless the ants signal them
 
-	There are several species of cheater ants anyway; these mimic the
-	mutualistic ants
+	There are several species of cheater ants anyway; these mimic the mutualistic ants
 
 ----------------------------------------------------------------------
 
@@ -792,11 +744,9 @@ Evolution and co-evolution
 
 	Many species have elaborate defenses against cheaters
 
-		Bacteria have to pass a large number of tests to enter and survive in
-		squid light organs; squids expel them frequently anyway
+		Bacteria have to pass a large number of tests to enter and survive in squid light organs; squids expel them frequently anyway
 
-		Plants punish or reward bacterial nodules depending on how much nitrogen
-		they fix
+		Plants punish or reward bacterial nodules depending on how much nitrogen they fix
 
 			If nitrogen is abundant, they may shut down the nodules entirely
 
@@ -804,8 +754,7 @@ Evolution and co-evolution
 
 			ANS Less likely to be penetrated by small things that won't spread them
 
-		COMMENT Avocadoes may be fatty to discourage consumption by
-		normal-sized things
+		COMMENT Avocadoes may be fatty to discourage consumption by normal-sized things
 
 ----------------------------------------------------------------------
 
@@ -825,11 +774,9 @@ Balance
 
 Linkage
 
-	Similar to within-species cooperation, there can be a lot of conflict when
-	fitness is not well linked, and more efficient evolution when species become
-	linked more closely
+	Similar to within-species cooperation, there can be a lot of conflict when fitness is not well linked, and more efficient evolution when species become linked more closely
 
-	Some species can \emph{only} survive with particular mutualists
+	Some species can *only* survive with particular mutualists
 
 		ants and some acacia trees
 
@@ -857,8 +804,7 @@ Example: leaf-cutter ants
 
 	The association is highly evolved
 
-		The ants culture bacteria that attack cheating fungi, but not their own
-		fungi
+		The ants culture bacteria that attack cheating fungi, but not their own fungi
 
 ----------------------------------------------------------------------
 
@@ -868,29 +814,25 @@ HIGHFIG webpix/antFungus.jpg
 
 ----------------------------------------------------------------------
 
+ Example: Mitochondria
 
-Example: Mitochondria
-
-	We don't think of mitochondria as having independent fitness, but there is
-	almost always some potential for conflict in biology
+	We don't think of mitochondria as having independent fitness, but there is almost always some potential for conflict in biology
 
 	Most eukaryotes have mitochondria inherited from a single parent
 
-		ANS To reduce mitochondrial competition that would be bad for the
-		eukaryote
+		ANS To reduce mitochondrial competition that would be bad for the eukaryote
 
 	Sometimes mitochondria are able to cause conflict with the eukaryote anyway!
 
 		ANS Suppress production of offspring which don't include them
 
-		ANS For example, by favoring a female-biased sex ratio in less-complex
-		eukaryotes
+		ANS For example, by favoring a female-biased sex ratio in less-complex eukaryotes
 
 ----------------------------------------------------------------------
 
 Conclusions
 
-	Positive interactions are pervasive 
+	Positive interactions are pervasive
 
 		And a major driver of evolution
 
@@ -910,11 +852,9 @@ Conclusions
 
 EXTRA
 
-fungus-farming, aphid-tending
-	bacterial associations
+fungus-farming, aphid-tending bacterial associations
 
-Fruit overloading (sugar or fat)
-	avocado, plaintain, olive
+Fruit overloading (sugar or fat) avocado, plaintain, olive
 
 Horizontal vs vertical transmission
 
@@ -923,5 +863,3 @@ From Tests:
 Something about EPS co-operation and RPS dynamics (or not)
 
 Could be two questions, because EPS parasites would need to balance, they couldn't take over
-
-

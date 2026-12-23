@@ -34,14 +34,15 @@ vim_session:
 
 ## README is for people who might want to actually fork this; may not be up to date
 Sources = Makefile
-Sources += $(wildcard *.md)
+Sources += README.md claude.md germ.md index.md notes.md resources.md
 
 ## Keeping track of schedule
 Sources += lectures.txt
 
-## Markdown pipeline experiment (see mdtalk/mdtalk.mk)
-## linear.draft.md.pdf: linear.txt
-Sources += $(wildcard mdtalk/*.py mdtalk/*.fmt mdtalk/*.lua mdtalk/*.pandoc mdtalk/*.mk)
+## Markdown pipeline (see mdtalk/mdtalk.mk): .dmu → .md → .tex → .pdf
+## The .txt lectures were converted once with mdtalk/txt2dmu.py (2026 Dec)
+Sources += $(wildcard mdtalk/*.py mdtalk/*.format mdtalk/*.lua mdtalk/*.pandoc mdtalk/*.mk)
+Sources += local.dmu.format
 -include mdtalk/mdtalk.mk
 
 ######################################################################
@@ -83,121 +84,122 @@ hotdirs += $(pardirs)
 
 ## Lectures
 
-Sources += $(wildcard *.txt *.poll)
+## Lectures are .dmu files (see mdtalk/mdtalk.mk); outputs are <lecture>.<format>.pdf
+Sources += $(filter-out %.cut.dmu, $(wildcard *.dmu)) $(wildcard *.poll)
 
 # Unit 1 (Intro)
 
-## intro.poll.csv: intro.txt pollcsv.pl
+## intro.poll.csv: intro.dmu pollcsv.pl
 ## intro.html: intro.step
-## intro.outline.pdf: intro.txt
+## intro.outline.pdf: intro.dmu
 
-## intro.draft.pdf: intro.txt intro.draft.tex
-## intro.final.pdf: intro.txt
-## intro.handouts.pdf: intro.txt
-## intro.complete.pdf: intro.txt
+## intro.draft.pdf: intro.dmu
+## intro.final.pdf: intro.dmu
+## intro.handouts.pdf: intro.dmu
+## intro.complete.pdf: intro.dmu
 ## intro.handouts.docx: intro.handouts.tex
 
-## math.handouts.pdf: math.txt
-## math.complete.pdf: math.txt
+## math.handouts.pdf: math.dmu
+## math.complete.pdf: math.dmu
 
 # Unit 2 (Linear population growth)
-linear.poll.csv: linear.txt pollcsv.pl
+linear.poll.csv: linear.dmu pollcsv.pl
 linear.html: linear.step
-linear.outline.pdf: linear.txt
+linear.outline.pdf: linear.dmu
 
-linear.final.pdf: linear.txt
-linear.draft.pdf: linear.txt
-linear.handouts.pdf: linear.txt
-linear.complete.pdf: linear.txt
+linear.final.pdf: linear.dmu
+linear.draft.pdf: linear.dmu
+linear.handouts.pdf: linear.dmu
+linear.complete.pdf: linear.dmu
 
 ## This pathway exists but has issues; only try if somebody makes a specific request
-linear.handouts.docx:
+linear.handouts.docx: linear.handouts.tex
 
 # Unit 3 (Non-linear population growth)
 
-# nonlinear.final.pdf: nonlinear.txt
-# nonlinear.draft.pdf: nonlinear.txt
-# nonlinear.handouts.pdf: nonlinear.txt
-# nonlinear.complete.pdf: nonlinear.txt
+# nonlinear.final.pdf: nonlinear.dmu
+# nonlinear.draft.pdf: nonlinear.dmu
+# nonlinear.handouts.pdf: nonlinear.dmu
+# nonlinear.complete.pdf: nonlinear.dmu
 
-# nonlinear.poll.csv: nonlinear.txt pollcsv.pl
+# nonlinear.poll.csv: nonlinear.dmu pollcsv.pl
 # nonlinear.html: nonlinear.step
-# nonlinear.outline.pdf: nonlinear.txt
+# nonlinear.outline.pdf: nonlinear.dmu
 
-## delay.txt a suppressed section of nonlinear (2021)
+## delay.dmu a suppressed section of nonlinear (2021)
 
 # Unit 4 (Structured populations)
 
-## structure.final.pdf: structure.txt
-## structure.draft.pdf: structure.txt structure.draft.tex
-## structure.handouts.pdf: structure.txt
-## structure.complete.pdf: structure.txt
+## structure.final.pdf: structure.dmu
+## structure.draft.pdf: structure.dmu
+## structure.handouts.pdf: structure.dmu
+## structure.complete.pdf: structure.dmu
 
-## structure.poll.csv: structure.txt pollcsv.pl
+## structure.poll.csv: structure.dmu pollcsv.pl
 ## structure.html: structure.step
-## structure.outline.pdf: structure.txt
+## structure.outline.pdf: structure.dmu
 
-## life_history.final.pdf: life_history.txt
-## life_history.draft.pdf: life_history.txt
-## life_history.handouts.pdf: life_history.txt
-## life_history.complete.pdf: life_history.txt
-## life_history.cut.complete.pdf: life_history.txt
+## life_history.final.pdf: life_history.dmu
+## life_history.draft.pdf: life_history.dmu
+## life_history.handouts.pdf: life_history.dmu
+## life_history.complete.pdf: life_history.dmu
+## life_history.cut.complete.pdf: life_history.dmu
 
 # Unit 6 (competition)
 
-competition.final.pdf: competition.txt
-competition.draft.pdf: competition.txt
-competition.handouts.pdf: competition.txt
-competition.complete.pdf: competition.txt
+competition.final.pdf: competition.dmu
+competition.draft.pdf: competition.dmu
+competition.handouts.pdf: competition.dmu
+competition.complete.pdf: competition.dmu
 
-competition.poll.csv: competition.txt pollcsv.pl
+competition.poll.csv: competition.dmu pollcsv.pl
 competition.html: competition.step
-competition.outline.pdf: competition.txt
+competition.outline.pdf: competition.dmu
 
 ## April Fools!
-humble.draft.pdf: humble.txt
+humble.draft.pdf: humble.dmu
 humble.html: humble.step
 
 # Unit 7 (predation)
-## exploitation.draft.pdf: exploitation.txt
-## exploitation.final.pdf: exploitation.txt
-## exploitation.handouts.pdf: exploitation.txt
-## exploitation.complete.pdf: exploitation.txt
-## exploitation.poll.csv: exploitation.txt pollcsv.pl
+## exploitation.draft.pdf: exploitation.dmu
+## exploitation.final.pdf: exploitation.dmu
+## exploitation.handouts.pdf: exploitation.dmu
+## exploitation.complete.pdf: exploitation.dmu
+## exploitation.poll.csv: exploitation.dmu pollcsv.pl
 ## exploitation.html: exploitation.step
-## exploitation.outline.pdf: exploitation.txt
-## exploitation.cut.complete.pdf: exploitation.txt
+## exploitation.outline.pdf: exploitation.dmu
+## exploitation.cut.complete.pdf: exploitation.dmu
 
-# disease.final.pdf: disease.txt
-# disease.draft.pdf: disease.txt
-# disease.handouts.pdf: disease.txt
-# disease.complete.pdf: disease.txt
+# disease.final.pdf: disease.dmu
+# disease.draft.pdf: disease.dmu
+# disease.handouts.pdf: disease.dmu
+# disease.complete.pdf: disease.dmu
 
-# disease.poll.csv: disease.txt pollcsv.pl
+# disease.poll.csv: disease.dmu pollcsv.pl
 # disease.html: disease.step
-# disease.outline.pdf: disease.txt
+# disease.outline.pdf: disease.dmu
 
 # Unit 8B (Corona supplement)
 # Special lesson 2020 (early!) All deleted
 # Supplement 2022 put in its place
 ## 2024: Lifting pathogen aggressiveness; probably pretty deprecated now
-## corona.poll.csv: corona.txt pollcsv.pl
+## corona.poll.csv: corona.dmu pollcsv.pl
 ## corona.html: corona.step
-## corona.outline.pdf: corona.txt
+## corona.outline.pdf: corona.dmu
 
-## corona.final.pdf: corona.txt
-## corona.draft.pdf: corona.txt
-## corona.handouts.pdf: corona.txt
-## corona.complete.pdf: corona.txt
+## corona.final.pdf: corona.dmu
+## corona.draft.pdf: corona.dmu
+## corona.handouts.pdf: corona.dmu
+## corona.complete.pdf: corona.dmu
 
 ## Unit 9 Mutualism and co-operation 
-## helping.final.pdf: helping.txt
-## helping.draft.pdf: helping.txt
-## helping.handouts.pdf: helping.txt
-## helping.complete.pdf: helping.txt
+## helping.final.pdf: helping.dmu
+## helping.draft.pdf: helping.dmu
+## helping.handouts.pdf: helping.dmu
+## helping.complete.pdf: helping.dmu
 
 ## helping.html: helping.step
-## helping.outline.pdf: helping.txt
+## helping.outline.pdf: helping.dmu
 
 ######################################################################
 
@@ -224,11 +226,12 @@ pandoc_r = pandoc -o $@ $<
 ## Midterm complete notes
 
 ## Remember not to allow to CUTOFF magic words in same file
-## structure.cut.complete.pdf: structure.txt
-## life_history.cut.complete.pdf: life_history.txt
-## competition.cut.complete.pdf: competition.txt
-## If we keep these intermediate, they should disappear (and not be committed)
-%.cut.txt: %.txt
+## structure.cut.complete.pdf: structure.dmu
+## life_history.cut.complete.pdf: life_history.dmu
+## competition.cut.complete.pdf: competition.dmu
+## These are intermediate, and are not committed
+Ignore += *.cut.dmu
+%.cut.dmu: %.dmu
 	perl -npe "last if /CUTOFF/" $< | perl -npe "s/UNIT.*/UNIT Provisional notes/" > $@
 
 ######################################################################
@@ -273,8 +276,9 @@ units.html: units.step
 ######################################################################
 
 ## Formatting
-## Script is talkdir/lect.pl
-## Current rules are in talkdir/txt.format _and_
+## Script is mdtalk/lect.py (.dmu → .md); pandoc and spans.lua make the .tex
+## Current rules are in mdtalk/dmu.format _and_ local.dmu.format (see the Markdown pipeline section above)
+## local.txt.format is the old (perl) version, kept for reference
 Sources += local.txt.format
 
 ## Copyright notice
@@ -294,7 +298,7 @@ Sources += $(wildcard *.pl)
 ## Use semi-colons for MC
 ## | for separation (or ?; will that work for pdf outputs?)
 Ignore += *.poll.csv
-%.poll.csv: %.txt pollcsv.pl
+%.poll.csv: %.dmu pollcsv.pl
 	$(PUSH)
 
 ######################################################################
@@ -332,7 +336,6 @@ makestuff:
 	git clone --depth 1 $(msrepo)/makestuff
 
 -include makestuff/os.mk
--include makestuff/newtalk.mk
 -include makestuff/texj.mk
 -include makestuff/webpix.mk
 -include makestuff/hotcold.mk

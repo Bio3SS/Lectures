@@ -1,0 +1,111 @@
+## Local rules for .dmu → .md, in parallel with local.txt.format
+## Appended to mdtalk/dmu.format; a later rule for the same command wins
+
+######################################################################
+
+## Adaptive content (time control)
+## Don't use SLIDE when there's another command!
+
+SHORTCOMMENT ^OFFSLIDE %%
+
+SHORTSLIDE ^OFFSLIDE %%
+
+SHORT ^OFFLINE %%
+
+REGSLIDE ^ONSLIDE %%
+
+REGULAR ^ON %%
+
+REGCOMMENT ^CSLIDE %%
+
+LONGCOMMENT ^OFFSLIDE %%
+
+LONGSLIDE ^OFFSLIDE %%
+
+LONG ^OFFLINE %%
+
+## April Fools!
+APRIL ^NULLSLIDE
+
+## Midterm notes cutoff should be leaveable and ignored unless .cut notes are called for
+CUTOFF NULLSLIDE
+
+######################################################################
+
+## Titles
+## Old versions set \title for beamer (NOFRAME); that doesn't fit pandoc
+
+INTRO # Bio 3SS %% {-}
+draft final: ### Bio 3SS %%
+
+CHAPTER # Bio 3SS Unit %% {-}
+draft final: ### Bio 3SS Unit %%
+
+######################################################################
+
+## Polls (syntax unchanged: POLL label then the question)
+## Note that csv does not go through lect.py!
+## If we mess with these we need to check the csv-side code as well
+
+## Even-year poll question (current)
+## POLL \href{https://www.polleverywhere.com/%}{\color{pollcolor}%|}%!
+
+POLL %| %!
+draft: [%|]{.poll} %!
+outline: %!
+
+## Polls added for virtual class; revisit whether to make them hand-raisy
+VPOLL ^POLL %%
+
+## Show poll question in notes before it's made. Flag in draft
+
+NEWPOLL Poll: %| %!
+draft: [Unlinked poll!:]{.poll} %| %!
+outline: %!
+
+## Useful syntax? Not used.
+POLLTEXT %? %| %!
+
+## Comments are shown in class, but not in the notes
+OLDCOMMENT %!
+complete: [*Comment*]{.uline}**:** %%
+draft final: [%%]{.oldshort}
+
+######################################################################
+
+## Special reference
+MATREF ^HREF https://bio3ss.github.io/materials/% %%
+
+ADD %!
+draft: Aadd %%
+
+######################################################################
+
+## Old formatting stuff
+
+CLASS %!
+draft final: ^%%
+
+## Answer slide for class only (and complete notes)
+ASLIDE %!
+handouts: NULLSLIDE
+draft final: ^DEFHEAD [[%%]{.emph}]{.uline}
+complete: ^DEFHEAD [Answer slide]{.uline}: [%%]{.emph}
+
+## Comment slide (like an answer slide, but less important)
+CSLIDE %!
+handouts: NULLSLIDE
+draft final: ^DEFHEAD [%%]{.emph}
+complete: ^DEFHEAD [Comment slide]{.uline}: [%%]{.emph}
+
+## Question slide for class and _incomplete_ notes
+QSLIDE ^DEFHEAD %%
+complete: NULLSLIDE
+
+## Continue a slide with the same heading
+CONT %!
+draft final: ^DEFHEAD [%%]{.emph}
+
+## A heading just for the slide
+SLIDEHEAD %!
+draft final: ^DEFHEAD %%

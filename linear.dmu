@@ -36,9 +36,9 @@ BC
 
 	Models are always simplifications of reality
 
-		``The map is not the territory''
+		"The map is not the territory"
 
-		``All models are wrong, but some are useful''
+		"All models are wrong, but some are useful"
 
 	Models are useful for:
 
@@ -56,32 +56,25 @@ EC
 
 Dynamical models
 
-	\textbf{Dynamical models} describe rules for how a system changes at
-	each point in time
+	**Dynamical models** describe rules for how a system changes at each point in time
 
-	We will see how these assumptions about how the system
-	\emph{changes} lead to conclusions about what the system \emph{does}
-	over longer time periods
+	We will see how these assumptions about how the system *changes* lead to conclusions about what the system *does* over longer time periods
 
 ----------------------------------------------------------------------
 
 States and state variables
 
-	Our dynamic models imagine that a system has a \textbf{state} at any
-	given time, described by one or more \textbf{state variables}
+	Our dynamic models imagine that a system has a **state** at any given time, described by one or more **state variables**
 
 	These are the things that follow our rules and change
 
 	Examples:
 
-		Dandelions: state is population size, described by one state
-		variable (the number of individuals)
+		Dandelions: state is population size, described by one state variable (the number of individuals)
 
-		Bacteria: state is population density, described by one state
-		variable (the number of individuals per ml)
+		Bacteria: state is population density, described by one state variable (the number of individuals per ml)
 
-		Pine trees: state is amount of wood, described by one state
-		variable (tons per hectare)
+		Pine trees: state is amount of wood, described by one state variable (tons per hectare)
 
 	Limiting the number of state variables is key to simple models
 
@@ -89,24 +82,21 @@ States and state variables
 
 Parameters
 
-	\textbf{Parameters} are the quantities that describe how the
-	rules for our system work
+	**Parameters** are the quantities that describe how the rules for our system work
 
 	Examples:
 
 		Birth rate, death rate, fecundity, survival probability
 
-	Typically \emph{remain constant} while we are simulating a particular
-	scenario
+	Typically *remain constant* while we are simulating a particular scenario
 
-	\emph{Vary} when we compare different scenarios
+	*Vary* when we compare different scenarios
 
 ----------------------------------------------------------------------
 
 How do populations change?
 
-	I survey a population of elk in northern Ontario in 2019, and again in 2023.
-	I get a different answer the second time.
+	I survey a population of elk in northern Ontario in 2019, and again in 2023. I get a different answer the second time.
 
 	POLL  What are some reasons why this answer might change?
 
@@ -122,12 +112,9 @@ How do populations change?
 
 Censusing and intermediate variables
 
-	Often, our population models will imagine that the population is
-	\textbf{censused} (counted) at particular periods of time
+	Often, our population models will imagine that the population is **censused** (counted) at particular periods of time
 
-	Calculations of what happens between census times may be part of how
-	we make our population model, without showing up in the main model
-	itself
+	Calculations of what happens between census times may be part of how we make our population model, without showing up in the main model itself
 
 		For example, our moth and dandelion examples
 
@@ -143,8 +130,7 @@ Linear population models
 
 		Total rate is the per capita rate multiplied by population size
 
-	If per capita rates are constant, we say that our population
-	\emph{models} are \textbf{linear}
+	If per capita rates are constant, we say that our population *models* are **linear**
 
 		Linear models do not usually correspond to linear growth!
 
@@ -194,12 +180,12 @@ BC
 
 		ANS Number of moths/ha
 
-	Parameters 
+	Parameters
 
 		ANS Number of eggs
-		
+
 		ANS sex ratio
-		
+
 		ANS larval survival, pupal survival, adult survival
 
 		ANS Time step
@@ -253,7 +239,7 @@ BC
 
 			ANS Number of seeds
 
-	Parameters 
+	Parameters
 
 		ANS Seed production, survival to adulthood, adult survival
 
@@ -279,14 +265,11 @@ SS A simple discrete-time model
 
 Assumptions
 
-	If we have $N$ individuals after $T$ time steps, what determines how
-	many individuals we have after $T+1$ time steps?
+	If we have $N$ individuals after $T$ time steps, what determines how many individuals we have after $T+1$ time steps?
 
-		A fixed proportion $p$ of the population (on
-		average) survives to be counted at time step $T+1$
+		A fixed proportion $p$ of the population (on average) survives to be counted at time step $T+1$
 
-		Each individual creates (on average) $f$ new individuals
-		that will be counted at time step $T+1$
+		Each individual creates (on average) $f$ new individuals that will be counted at time step $T+1$
 
 	How many individuals do we expect in the next time step?
 
@@ -300,11 +283,9 @@ CONT Assumptions
 
 BC
 
-	Individuals are \textbf{independent}: what I do does not depend on
-	how many other individuals are around
+	Individuals are **independent**: what I do does not depend on how many other individuals are around
 
-	The population is censused at regular time intervals $\Delta
-	t$
+	The population is censused at regular time intervals $\Delta t$
 
 		Usually $\Delta t$ = 1\yr
 
@@ -322,11 +303,11 @@ EC
 
 Definitions
 
-	$p$ is the \textbf{survival probability}
+	$p$ is the **survival probability**
 
-	$f$ is the \textbf{fecundity}
+	$f$ is the **fecundity**
 
-	$\lambda \equiv p + f$ is the \textbf{finite rate of increase}
+	$\lambda \equiv p + f$ is the **finite rate of increase**
 
 		... associated with the time step $\Delta t$
 
@@ -336,13 +317,13 @@ Definitions
 
 Model
 
-	Dynamics: 
+	Dynamics:
 
-		$N_{T+1} = \lambda N_T$ 
+		$N_{T+1} = \lambda N_T$
 
 		$t_{T+1} = t_T + \Delta t$
 
-	Solution: 
+	Solution:
 
 		$N_T = N_0 \lambda^T$
 
@@ -378,7 +359,7 @@ Interpretation
 
 	We can understand why populations change exponentially sometimes
 
-	We can look for \emph{reasons} when they don't
+	We can look for *reasons* when they don't
 
 ----------------------------------------------------------------------
 
@@ -388,15 +369,13 @@ BC
 
 	Moths
 
-		$p=0$, so $\lambda=f$. 
+		$p=0$, so $\lambda=f$.
 
-			Moths are \textbf{semelparous} (reproduce once); they have
-			an \textbf{annual} population
+			Moths are **semelparous** (reproduce once); they have an **annual** population
 
 	Dandelions
 
-		If $p>0$, then the dandelions are \textbf{iteroparous}; they are
-		a \textbf{perennial} population
+		If $p>0$, then the dandelions are **iteroparous**; they are a **perennial** population
 
 NC
 
@@ -414,8 +393,7 @@ SS A simple continuous-time model
 
 Assumptions
 
-	If we have $N$ individuals at time $t$, how does the population
-	change?
+	If we have $N$ individuals at time $t$, how does the population change?
 
 		Individuals are giving birth at per-capita rate $b$
 
@@ -423,17 +401,15 @@ Assumptions
 
 	How we describe the population dynamics?
 
-		ANS $\ds \frac{dN}{dt} = (b-d)N $
+		ANS $\ds \frac{dN}{dt} = (b-d)N$
 
-		ANS That's what calculus is \emph{for} -- describing
-		instantaneous rates of change
+		ANS That's what calculus is *for* -- describing instantaneous rates of change
 
 ----------------------------------------------------------------------
 
 CONT Assumptions
 
-	Individuals are \textbf{independent}: what I do does not depend on
-	how many other individuals are around
+	Individuals are **independent**: what I do does not depend on how many other individuals are around
 
 	The population can be censused at any time
 
@@ -443,14 +419,13 @@ CONT Assumptions
 
 ----------------------------------------------------------------------
 
+ Definitions
 
-Definitions
+	$b$ is the **birth rate**
 
-	$b$ is the \textbf{birth rate}
+	$d$ is the **death rate**
 
-	$d$ is the \textbf{death rate}
-
-	$r \equiv b-d$ is the {\bf instantaneous rate of increase}.
+	$r \equiv b-d$ is the **instantaneous rate of increase**.
 
 	These quantities have true units:
 
@@ -458,18 +433,17 @@ Definitions
 
 			ANS $\equiv$ (indiv/[time])/indiv
 
-	COMMENT With units, we don't need to mess with “associated with a time
-	period”
+	COMMENT With units, we don't need to mess with “associated with a time period”
 
 ----------------------------------------------------------------------
 
 Model
 
-	Dynamics: 
+	Dynamics:
 
-		$\ds \frac{dN}{dt} = rN $
+		$\ds \frac{dN}{dt} = rN$
 
-	Solution: 
+	Solution:
 
 		$N(t) = N_0 \exp(rt)$
 
@@ -499,12 +473,11 @@ DOUBLEFIG exponential/growth.Rout-0.pdf exponential/growth.Rout-1.pdf
 
 Summary
 
-	We can construct simple, conceptual models and make them into
-	dynamic models
+	We can construct simple, conceptual models and make them into dynamic models
 
-	If we assume that \emph{individuals} behave independently, then
+	If we assume that *individuals* behave independently, then
 
-		we expect \emph{populations} to grow (or decline) exponentially
+		we expect *populations* to grow (or decline) exponentially
 
 ----------------------------------------------------------------------
 
@@ -546,18 +519,13 @@ Manipulating units
 
 BC
 
-	We can {multiply} quantities with different units by keeping track
-	of the units
+	We can {multiply} quantities with different units by keeping track of the units
 
-	We \emph{cannot} {add} quantities with different units (unless they
-	can be converted to the same units)
+	We *cannot* {add} quantities with different units (unless they can be converted to the same units)
 
 	POLL  How many seconds are there in a day?
 
-		ANS
-		$\bigeq \frac{60 \uname{sec}}{\uname{min}} $ 
-		$\bigeq  \cdot \frac{60 \uname{min}}{\uname{hr}} $ 
-		$\bigeq \cdot \frac{24\uname{hr}}{\uname{day}}$ 
+		ANS $\bigeq \frac{60 \uname{sec}}{\uname{min}}$ $\bigeq  \cdot \frac{60 \uname{min}}{\uname{hr}}$ $\bigeq \cdot \frac{24\uname{hr}}{\uname{day}}$
 
 		ANS 86400 \uname{sec}/\uname{day}
 
@@ -575,13 +543,9 @@ Scaling
 
 	Quantities with units set scales, which can be changed
 
-		If I multiply all the quantities with units of time in my model
-		by 10, I should get an answer that looks the same, but
-		with a different time scale
+		If I multiply all the quantities with units of time in my model by 10, I should get an answer that looks the same, but with a different time scale
 
-		If a multiply all the quantities with units of dandelions in my
-		model by 10, I should get an answer that looks the same, but with
-		a different number of dandelions
+		If a multiply all the quantities with units of dandelions in my model by 10, I should get an answer that looks the same, but with a different number of dandelions
 
 ----------------------------------------------------------------------
 
@@ -609,8 +573,7 @@ DOUBLEFIG exponential/growth.Rout-0.pdf exponential/growth.Rout-4.pdf
 
 ----------------------------------------------------------------------
 
-
-Thinking about units 
+ Thinking about units
 
 	POLL  What is $10^{3 \dd}$? | What is 10 to the power of 3d?
 
@@ -618,12 +581,11 @@ Thinking about units
 
 	What is $10^{72\hr}$?
 
-		ANS Nonsense! $72\hr$ means \emph{exactly} the same thing as
-		$3\dd$ -- there is no way to resolve this to make sense.
+		ANS Nonsense! $72\hr$ means *exactly* the same thing as $3\dd$ -- there is no way to resolve this to make sense.
 
 	What is $3\dd \cdot 3\dd$?
 
-		ANS $9\dd^2$ -- this \emph{could} make sense
+		ANS $9\dd^2$ -- this *could* make sense
 
 			ANS but you probably asked the wrong question
 
@@ -633,13 +595,11 @@ Thinking about units
 
 Unit-ed quantities
 
-	Quantities with units \emph{scale}
+	Quantities with units *scale*
 
-		If you change everything with the same units by the same factor,
-		you should not change the behaviour of your system
+		If you change everything with the same units by the same factor, you should not change the behaviour of your system
 
-	We typically make sense of quantities with units by comparing them
-	to other quantities with the same units, e.g.: 
+	We typically make sense of quantities with units by comparing them to other quantities with the same units, e.g.:
 
 		birth rate vs.\ death rate
 
@@ -651,11 +611,9 @@ Unitless quantities
 
 	Quantities in exponents must be unitless
 
-	Quantities with variable exponents (quantities that can be
-	multiplied by themselves over and over) must be unitless
+	Quantities with variable exponents (quantities that can be multiplied by themselves over and over) must be unitless
 
-	Quantities that determine \emph{how} a system behaves must have a
-	unitless form
+	Quantities that determine *how* a system behaves must have a unitless form
 
 		Otherwise, they could be scaled
 
@@ -665,7 +623,7 @@ Unitless quantities
 
 	What unitless quantities have we already talked about?
 
-		ANS $\lambda$, $f$ and $p$. 
+		ANS $\lambda$, $f$ and $p$.
 
 		ANS These all depend on a time period
 
@@ -673,8 +631,7 @@ Unitless quantities
 
 REPSLIDE Moth calculation
 
-	Researchers studying a gypsy moth population make the following
-	estimates:
+	Researchers studying a gypsy moth population make the following estimates:
 
 		The average reproductive female lays 600 eggs
 
@@ -716,8 +673,7 @@ Closing the loop
 
 	In this version, we need to know:
 
-		ANS what proportion of reproductive adults are female: 
-		$\uname{rF}/\uname{rA}$
+		ANS what proportion of reproductive adults are female: $\uname{rF}/\uname{rA}$
 
 	Once we close the loop, it doesn't matter where we start:
 
@@ -737,7 +693,7 @@ Closing the loop
 
 Calculating $\lambda$
 
-	$\lambda \equiv p + f$ is the \textbf{finite rate of increase}
+	$\lambda \equiv p + f$ is the **finite rate of increase**
 
 	If $N_{T+1} = \lambda N_T$, what are the units of $\lambda$?
 
@@ -759,7 +715,7 @@ SEC Key parameters
 
 TSS Discrete-time model
 
-	$N_{T+1} = \lambda N_T$ 
+	$N_{T+1} = \lambda N_T$
 
 	$\lambda \equiv p + f$
 
@@ -803,17 +759,15 @@ Finite rate of increase
 
 	So $\lambda$ must be unitless
 
-	But it is \emph{associated with} the time step $\Delta t$
+	But it is *associated with* the time step $\Delta t$
 
-		Potentially confusing. It is often better to
-		use $\R$ or $r$ (see below).
+		Potentially confusing. It is often better to use $\R$ or $r$ (see below).
 
 ----------------------------------------------------------------------
 
-Reproductive number 
+Reproductive number
 
-	The reproductive number \R\ measures the average number of offspring
-	produced by a single individual over the course of its lifetime
+	The reproductive number \R\ measures the average number of offspring produced by a single individual over the course of its lifetime
 
 	POLL  The population will increase when \R\ldots:| The population will increase when R … .
 
@@ -829,14 +783,13 @@ Lifespan
 
 	In this model world, how long do individuals live, on average?
 
-	If $p$ is the proportion of individuals that survive, then the
-	proportion that die is:
+	If $p$ is the proportion of individuals that survive, then the proportion that die is:
 
 		ANS $\mu = 1-p$
 
-	How many time steps do you expect to survive, on average?  
+	How many time steps do you expect to survive, on average?
 
-		ANS $1/\mu$ 
+		ANS $1/\mu$
 
 			ANS Roughly makes sense, and is also right (trust me)
 
@@ -864,19 +817,19 @@ Comparison
 
 BCC
 
-\emph{Lifetime reproduction}
+*Lifetime reproduction*
 
 	$\R = f/\mu = f/(1-p)$
 
 	Unitless
 
-	Population behaviour depends on the \textbf{comparison} $\R:1$
+	Population behaviour depends on the **comparison** $\R:1$
 
 		Equivalent to $f:\mu$
 
 NCC
 
-\emph{Reproduction over one time step}
+*Reproduction over one time step*
 
 	$\lambda = f+p = f+(1-\mu)$
 
@@ -892,19 +845,17 @@ EC
 
 Is the population increasing?
 
-	What does $\lambda$ tell us about whether the population is
-	increasing?
+	What does $\lambda$ tell us about whether the population is increasing?
 
 		ANS Population is increasing each time step when $\lambda>1$
 
 	What does $\R$ tell us about whether the population is increasing?
 
-		ANS Population is increasing when $\R>1$.  Each individual is (on
-		average) more than replacing itself over its lifetime
+		ANS Population is increasing when $\R>1$.  Each individual is (on average) more than replacing itself over its lifetime
 
 	Therefore, these two criteria must be the same!
 
-		ANS Both come down to $f>\mu$.  
+		ANS Both come down to $f>\mu$.
 
 ----------------------------------------------------------------------
 
@@ -914,8 +865,7 @@ SS Continuous-time model
 
 Calculating birth rate
 
-	The birth rate $b$ in the continuous-time model is new individuals
-	per individual per unit time
+	The birth rate $b$ in the continuous-time model is new individuals per individual per unit time
 
 		An instaneous rate
 
@@ -931,8 +881,7 @@ Calculating birth rate
 
 Calculating death rate
 
-	The death rate $d$ in the continuous-time model is deaths per
-	individual per unit time
+	The death rate $d$ in the continuous-time model is deaths per individual per unit time
 
 		An instaneous rate
 
@@ -940,8 +889,7 @@ Calculating death rate
 
 	What happens to the individuals?
 
-		ANS The units cancel: individuals show up in the deaths part and in the
-		population part.
+		ANS The units cancel: individuals show up in the deaths part and in the population part.
 
 ----------------------------------------------------------------------
 
@@ -977,7 +925,7 @@ Comparison
 
 BCC
 
-\emph{Lifetime reproduction}
+*Lifetime reproduction*
 
 	$\R = bL = b/d$
 
@@ -989,9 +937,9 @@ BCC
 
 NCC
 
-\emph{Instantaneous change}
+*Instantaneous change*
 
-	$r = b-d $
+	$r = b-d$
 
 	Units [1/t] (a rate)
 
@@ -1005,20 +953,17 @@ EC
 
 Is the population increasing?
 
-	What does $r$ tell us about whether the population is
-	increasing?
+	What does $r$ tell us about whether the population is increasing?
 
-		ANS Population is increasing at any instant in time when
-		$r>0$
+		ANS Population is increasing at any instant in time when $r>0$
 
 	What does $\R$ tell us about whether the population is increasing?
 
-		ANS Population is increasing when $\R>1$.  Each individual is (on
-		average) more than replacing itself over its lifetime
+		ANS Population is increasing when $\R>1$.  Each individual is (on average) more than replacing itself over its lifetime
 
 	Therefore, these two criteria must be the same!
 
-		ANS Both come down to $b>d$.  
+		ANS Both come down to $b>d$.
 
 ----------------------------------------------------------------------
 
@@ -1034,8 +979,7 @@ TSS Links
 
 		$N_0 \rightarrow N_0 \exp(r\Delta t)$ in the same time period
 
-	To link them, we
-	set:
+	To link them, we set:
 
 		$\lambda = \exp(r\Delta t)$
 
@@ -1053,8 +997,7 @@ Characteristic time
 
 		$T_c = -1/r$ for exponential decline when $r<0$
 
-	Rule of thumb: population changes by a factor of 20 after 3
-	characteristic times
+	Rule of thumb: population changes by a factor of 20 after 3 characteristic times
 
 		$\exp(3) = 20.1$
 
@@ -1072,8 +1015,7 @@ PRESLIDE Long-term growth rate
 
 BC
 
-	What is the long-term average exponential growth rate (using either
-	$r$ or $\lambda$) of:
+	What is the long-term average exponential growth rate (using either $r$ or $\lambda$) of:
 
 		A successful population?
 
@@ -1095,18 +1037,15 @@ EC
 
 Example: Human population growth
 
-	In the last 50,000 years, the population of \textbf{modern humans} has
-	increased from about 1000 to about 7 billion
+	In the last 50,000 years, the population of **modern humans** has increased from about 1000 to about 7 billion
 
-	What value of $r$ does this correspond to?  If we use a time step of
-	20-year generations, what value of $\lambda$ does it correspond to?
+	What value of $r$ does this correspond to?  If we use a time step of 20-year generations, what value of $\lambda$ does it correspond to?
 
 		ANS $N(t) = N(0) \exp(rt)$
 
 			ANS $r = \log_e(N/N(0))/t$
 
-			ANS $r = \log_e(7000000000/1000)/50000\uname{yr}$ $=
-			0.0003/\uname{yr}$
+			ANS $r = \log_e(7000000000/1000)/50000\uname{yr}$ $= 0.0003/\uname{yr}$
 
 		ANS $N_T = N_0 \lambda^T$
 
@@ -1120,8 +1059,7 @@ Example: Human population growth
 
 Long-term growth rate
 
-	What is the long-term average exponential growth rate (using either
-	$r$ or $\lambda$) of:
+	What is the long-term average exponential growth rate (using either $r$ or $\lambda$) of:
 
 		A successful population?
 
@@ -1131,7 +1069,7 @@ Long-term growth rate
 
 		An unsuccessful population?
 
-			ANS \emph{Probably} very close to $r=0$ or $\lambda=1$ 
+			ANS *Probably* very close to $r=0$ or $\lambda=1$
 
 			ANS But a little smaller
 
@@ -1141,16 +1079,12 @@ Long-term growth rate
 
 Summary
 
-	We can make simple model worlds where populations are composed of
-	individuals that reproduce and die independently
+	We can make simple model worlds where populations are composed of individuals that reproduce and die independently
 
 		Discrete or continuous time
 
-	We can do structured closed-loop calculations and predict how these
-	populations will change
+	We can do structured closed-loop calculations and predict how these populations will change
 
-	If individuals are independent, we expect populations to change
-	exponentially through time
+	If individuals are independent, we expect populations to change exponentially through time
 
-		ANS The rate at which the population changes is proportional to the size
-		of the population
+		ANS The rate at which the population changes is proportional to the size of the population

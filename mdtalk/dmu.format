@@ -1,0 +1,362 @@
+## Formatting rules for .dmu → .md (pandoc markdown), in parallel with talkdir/txt.format
+## fmt.pl makes <output>.dmu.fmt from this file (and local.dmu.format)
+
+## Lines starting with # are comments
+## A rule is a command and its general pattern, followed by specific patterns
+## Specific patterns follow a list of outputs ended by a colon
+## A general pattern with a colon must be preceded by a blank line (rule: keep them all separated)
+
+## Outputs: slides draft final (beamer); handouts complete outline (article)
+
+## Patterns work on lines (see lect.py for the full list)
+## %% Takes the rest of the line
+## %+ Uses the rest of the line without taking it
+## %! Discards the rest of the line
+## %| Takes "sentence"
+## %? Eats word
+## %^ Takes optional word
+## % Takes word
+## A % right after a digit is a literal percent: height=90%
+
+## Spans like [text]{.answer} are turned into LaTeX by spans.lua
+## [text]{.emph} is emphasis that still works when text is empty
+
+################################################################
+
+# Specials
+
+!SEP -{16,}
+
+## Start a frame for a slide with no heading (pandoc starts a new slide at a horizontal rule)
+!NEWSLIDE NULL
+slides draft final: * * *
+
+# Input stuff
+
+FIX %!
+
+SPEAKER %!
+
+################################################################
+
+# Sectioning
+## Pandoc makes # and ## into \section and \subsection, and ### into a frame (--slide-level=3)
+## so we no longer need NOFRAME, SLIDESTART, BSL or ESL
+
+TOP NULLSLIDE
+
+PSEC \clearpage\n\n# %%
+slides draft final: # %%
+
+SEC # %%
+
+SS ## %%
+
+SSS ### %%
+slides draft final: ## %%
+
+## Slide titles
+DEFHEAD ### %% {-}
+slides draft final: ### %%
+outline: - %%
+
+SLIDEHEAD ^DEFHEAD %%
+
+SUBH **%%**
+slides draft final: \framesubtitle{%%}
+outline: %!
+
+DEFCOMM %%
+outline: %!
+
+## Reuse section name as frame title in presentation
+
+TPSEC ^PSEC %%
+slides draft final: # %%\n\n### %%
+outline: \clearpage\n\n# %%\n\n- %%
+
+TSEC ^SEC %%
+slides draft final: # %%\n\n### %%
+outline: # %%\n\n- %%
+
+TSS ^SS %%
+slides draft final: ## %%\n\n### %%
+outline: ## %%\n\n- %%
+
+TSSS ^SSS %%
+slides draft final: ## %%\n\n### %%
+outline: ### %%\n\n- %%
+
+NOSEC ^DEFHEAD %%
+slides complete handouts: * * *\n\n**%%**
+
+################################################################
+
+# Logical content formatting
+
+## handouts leave an empty bullet
+ANS %!
+handouts: \mbox{}%!
+complete: [**Answer**]{.uline}**:** %%
+final: \* [%%]{.answer .uncover}
+draft slides: \* [%%]{.answer}
+
+NOANS %!
+handouts: \mbox{}%!
+complete: [**Answer postponed**]{.uline}**:** %%
+slides final: \* [\ ]{.uncover}%!
+draft: \* [NOANS]{.answer}
+
+## Comments are shown in class, but not in the notes
+COMMENT %!
+complete: [*Comment*]{.uline}**:** %%
+slides draft final: [%%]{.short}
+
+RESTING %!
+
+## Something to change in the future (handouts already out): show in draft only
+CHANGE %!
+draft: [**Change: %%**]{.change}
+
+## To remind the lecturer
+REMARK %!
+draft: [**Remark: %%**]{.change}
+
+## Changes that need to be shown in final notes
+CORRECTION [**%%**]{.correction}
+
+STRIKE [%%]{.strike}
+
+CURL [<%%>]{.small}
+outline: %!
+
+CREDIT [*%%*]{.small}
+outline: %!
+
+CCREDIT [*Credit: %%*]{.small}
+outline: %!
+
+################################################################
+
+# Content switching
+
+## Slide level
+
+END ENDTALK
+
+EXTRA NULLSLIDE
+
+## Presentation-only slides
+PSLIDE NULLSLIDE
+slides final: ^DEFHEAD %%
+draft: ^DEFHEAD [%% (present)]{.emph}
+
+## Just one pic (no header)
+PICSLIDE NULLSLIDE
+slides draft final: ^%%
+
+## Slides with purely repetitive information (for classroom exposition)
+REPSLIDE NULLSLIDE
+draft: ^DEFHEAD [%% (repeat)]{.emph}
+final: ^DEFHEAD [%%]{.emph}
+
+## Previewing
+PRESLIDE NULLSLIDE
+draft: ^SLIDEHEAD [%% (preview)]{.emph}
+slides final: ^SLIDEHEAD %%
+
+## Refer to something outside like the textbook
+OUTSLIDE NULLSLIDE
+slides draft final: ^DEFHEAD [%% (outside)]{.emph}
+
+## Extra
+FUNSLIDE NULLSLIDE
+slides draft final: ^DEFHEAD [%% (Extra)]{.emph}
+
+## Deprecated
+RSLIDE NULLSLIDE
+slides final: ^DEFHEAD [%% (repeat)]{.emph}
+draft: ^DEFHEAD [%% (repeat OR preview?)]{.emph}
+
+## Title space omitted from notes
+TSPACE %!
+slides draft final: \vfill
+
+## A whole slide for notes only
+NSLIDE NULLSLIDE
+handouts complete: ^DEFHEAD %%
+
+## Line level
+
+## Short version for class, should go with NOTES
+SHORTCLASS [%%]{.shortclass}
+handouts complete: %!
+
+NOTES ^%%
+slides draft final: %!
+
+## Presentation only
+PRESENT %!
+slides draft final: ^%%
+
+## Mark as repetitive
+REP ^PRESENT %%
+
+## Mark as a picture
+PIC ^PRESENT %%
+
+## Repetitive slide heading (don't repeat the heading in notes)
+RHEAD %!
+slides draft final: ^DEFHEAD %%
+
+################################################################
+
+# Columns (fenced divs; pandoc writes the beamer columns, spans.lua adds \small)
+## Notes drop the column commands and keep the content, as before
+
+BC %!
+slides draft final: :::: {.columns align=center}\n::: {.column width="54%"}
+
+NC %!
+slides draft final: :::\n::: {.column width="40%"}
+
+EC %!
+slides draft final: :::\n::::
+
+BCC %!
+slides draft final: :::: {.columns align=center}\n::: {.column width="47%"}
+
+NCC %!
+slides draft final: :::\n::: {.column width="47%"}
+
+ECC ^EC
+
+################################################################
+
+# Pictures
+## Markdown images; percent heights are fractions of \textheight, percent widths of \linewidth
+## spans.lua centres an image that is alone in its paragraph (as \hfill … \hfill did)
+## With both width and height, spans.lua keeps the aspect ratio
+
+## Old style (height first), kept in LaTeX
+HFIG \hfill\includegraphics[height=%\textheight]{%}\hfill\mbox{}
+outline: %!
+
+LFIG \hfill\includegraphics[height=%\textheight,angle=270]{%}\hfill\mbox{}
+outline: %!
+
+## The %% is there so that we can pass post-formatting
+WFIG \hfill\includegraphics[width=%\textwidth]{%}\hfill\mbox{} %%
+outline: %!
+
+FIG ![](%){height=40%}
+slides draft final: ![](%){height=90%}
+outline: %!
+
+HIGHFIG ![](%){height=100%}
+outline: %!
+
+FRAMEFIG ![](%){height=90%}
+outline: %!
+
+FIGHFIG ^FRAMEFIG %%
+
+SMALLFIG ![](%){height=40%}
+slides draft final: ![](%){height=80%}
+outline: %!
+
+HIGHPIC ^PIC HIGHFIG %%
+
+WIDEPIC ^PIC WIDEFIG %%
+
+LANDFIG ^LFIG 0.4 %%
+slides draft final: ^LFIG 0.9 %%
+
+WIDEFIG ![](%){width=100%} %%
+outline: %!
+
+DIAGRAM ^WIDEFIG % \vspace{-0.7in}
+
+SIDEFIG %!
+slides draft final: ^WIDEFIG %%
+
+HIDEFIG %!
+slides draft final: ![](%){height=45%}
+
+## Column figure by default is wide in presentations only
+CFIG ^FIG %%
+slides draft final: ^WIDEFIG %%
+
+LCFIG ^LANDFIG %%
+slides draft final: \hfill\includegraphics[width=0.9\textwidth,angle=270]{%}\hfill\mbox{}
+
+## Figures next to each other (old DBFIG used minipages sized by \dfwidth and \dfheight)
+## Slides: sized by height only, as before (old \dfheight was 0.55\textheight in beamer)
+## Notes: the old pairs overflowed their minipages; here width is capped so they stay on one line
+DOUBLEFIG \hfill![](%){width=48% height=40%}\hfill![](%){width=48% height=40%}\hfill\mbox{}
+slides draft final: \hfill![](%){height=55%}\hfill![](%){height=55%}\hfill\mbox{}
+outline: %!
+
+DOUBLEPDF ^DOUBLEFIG %+-0.pdf %-1.pdf
+
+## A pause has to be its own paragraph
+PAUSE %!
+final: . . .
+draft: \*
+
+################################################################
+
+# Hyperlinks
+
+HLINK <%%>
+outline: %!
+
+## Pandoc reads \href as a link; the url comes first, so we can't easily write [text](url)
+## nhref adds explicit url for clarity in notes
+HREF \href{%}{%%}
+slides draft final: [\href{%}{%%}]{.link}
+handouts complete: \nhref{%}{%%}
+outline: %!
+
+## Moved from talks assorted local files
+ONSLIDE ^DEFHEAD %%
+
+ONREP ^REPSLIDE %%
+
+ONCOMM ^%%
+
+ONPRES ^PSLIDE %%
+
+OFFSLIDE NULLSLIDE
+
+VSFIG \includegraphics[height=0.45\textheight]{%}\hfill\mbox{}
+
+VSRFIG \hfill\includegraphics[height=0.45\textheight]{%}
+
+BSFIG \includegraphics[height=0.52\textheight]{%}\hfill\mbox{}
+
+BSRFIG \hfill\includegraphics[height=0.38\textheight]{%}
+
+## Input
+
+INPUT \input{%} %%
+outline: %!
+
+################################################################
+
+## Control words; edit for specific talks
+## Use SLIDE or LINE
+
+OFF Do not use off!!
+
+NOON ^DEFHEAD %%
+draft: ^DEFHEAD ON %%
+
+ONLINE ^%%
+
+OFFLINE %!
+draft: OFF %%
+
+## End of base content
+
+## Begin local content
