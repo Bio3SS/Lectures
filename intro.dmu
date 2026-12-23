@@ -1115,9 +1115,9 @@ Bacteriostasis answers
 
 Bacteriostasis analysis
 
-	Rate of exponential decline is $r = 0.02/\hr$
+	Rate of exponential decline is $r = -0.02/\hr$
 
-	Characteristic time is $T_c = 1/r = 50 \hr$
+	Characteristic time is $T_c = -1/r = 50 \hr$
 
 	It is useful to think about time scales in exponential change by *comparing* elapsed time to characteristic time
 
