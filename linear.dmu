@@ -519,9 +519,9 @@ Manipulating units
 
 BC
 
-	We can {multiply} quantities with different units by keeping track of the units
+	We can multiply quantities with different units by keeping track of the units
 
-	We *cannot* {add} quantities with different units (unless they can be converted to the same units)
+	We *cannot* add quantities with different units (unless they can be converted to the same units)
 
 	POLL  How many seconds are there in a day?
 
