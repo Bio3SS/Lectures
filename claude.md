@@ -1,3 +1,6 @@
+
+----------------------------------------------------------------------
+
 Take a look at the pipeline for making various kinds of pdf files from .txt files.
 
 In ../usTests, claude and I built a similar pipeline for a simpler flavor of markdown, but based on the same scaffold. You can look at the charge.md file there.
@@ -108,4 +111,20 @@ I'm feeling like DOUBLEFIG will be an obstacle to the markdown route; let me kno
   output, say draft, to check how well the usTests scaffold carries over?
 
 ✻ Cooked for 1m 50s · done 10:08 p.m.
+
+----------------------------------------------------------------------
+
+A big change. Let's use commands at the level of lines (newline-delimited), not paragraphs. Paragraph breaks should still delimit items and latex paragraphs. This should obviate the need for %| and %_. 
+
+Let's feel free to change the .txt files freely for experiments. To do that, let's make .dmu (dumb markup) files from the .tex files, and let's have a dependency-free rule to do it (so that we never accidentally destroy a .dmu that we've been working on, but can remake manually when experimenting (by deleting the target). Anything simple (like \emph, \bf or \textbf syntax, for example) should just be changed to markdown style. The conversion should also remove existing newlines within paragraphs, since these are mostly not functional (some may have to be returned manually, that's fine). 
+
+Let's make dmu.format and dmu.%.fmt files in parallel with current txt versions.
+
+Let's skip the backtick checking and first just make a plain .md pipeline, we can work on .rmd later.
+
+Things that can be less tex-y (like your DOUBLEFIG suggestion), you should go ahead and do.
+
+It seems better to split into slides before doing the indent parsing, not sure why you think otherwise.
+
+Let me know if you have any questions or thoughts before you spin it up.
 
