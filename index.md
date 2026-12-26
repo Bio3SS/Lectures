@@ -4,10 +4,9 @@ claude.md
 resources.md ##
 germ.md
 
+README.md
 lectures.txt
 notes.md
-notes.txt
-README.md
 
 pollcsv.pl
 

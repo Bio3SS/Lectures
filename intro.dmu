@@ -118,11 +118,9 @@ Dushoff
 
 		HIV, rabies, ebola, influenza, \ldots
 
-		SHORTCLASS See notes for more info
+		CLASS See notes for more info
 
 		NOTES HLINK https://mac-theobio.github.io/dushoff.html
-
-		NOTES HLINK https://twitter.com/jd_mathbio
 
 ----------------------------------------------------------------------
 
@@ -186,7 +184,7 @@ FIG my_images/mysteryTAs.png
 
 ----------------------------------------------------------------------
 
-PSLIDE TAs
+EXTRA PSLIDE TAs
 
 BCC
 
@@ -244,8 +242,6 @@ Population ecology
 		ANS The study of how organisms interact with each other and with the environment at the population scale
 
 		ANS Larger spatial scale, longer temporal scale
-
-		ADD Used to be here:  We use ...
 
 ----------------------------------------------------------------------
 
@@ -417,7 +413,7 @@ BC
 
 		ANS 125?
 
-		HREF http://tinyurl.com/DandelionModel2026 Dandelion spreadsheet
+		HREF https://tinyurl.com/DandelionModel2027 Dandelion spreadsheet
 
 	The spreadsheet is an implementation of a dynamical model!
 
@@ -445,11 +441,9 @@ BC
 
 	A pest species that feeds on deciduous trees
 
-	ADD Formerly called "gypsy moth"; renamed spongy moth in 2022 (Entomological Society of America)
+		COMMENT Formerly called "gypsy moth"; renamed in 2022
 
-	Introduced to N. America from Europe 6000 years ago
-
-		CORRECTION Where did that come from? Right answer is 150 years
+	Introduced to N. America from Europe 150 years ago
 
 	Capable of wide-scale defoliation
 
